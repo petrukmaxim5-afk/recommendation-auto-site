@@ -24,9 +24,7 @@
   --max:1200px;
 }
 
-* {
-  box-sizing:border-box;
-}
+* { box-sizing:border-box; }
 
 html {
   scroll-behavior:smooth;
@@ -52,36 +50,19 @@ body:after {
   background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
 }
 
-a {
-  color:inherit;
-  text-decoration:none;
-}
-
-button,input,select,textarea {
-  font:inherit;
-}
-
-button {
-  cursor:pointer;
-}
-
-img {
-  display:block;
-  max-width:100%;
-}
+a { color:inherit; text-decoration:none; }
+button,input,select,textarea { font:inherit; }
+button { cursor:pointer; }
+img { display:block; max-width:100%; }
 
 .container {
   width:min(var(--max),calc(100% - 44px));
   margin:auto;
 }
 
-.accent {
-  color:var(--accent);
-}
+.accent { color:var(--accent); }
 
-.section {
-  padding:105px 0;
-}
+.section { padding:105px 0; }
 
 .eyebrow {
   color:var(--accent);
@@ -144,9 +125,7 @@ img {
   transition:left .65s;
 }
 
-.btn:hover:after {
-  left:150%;
-}
+.btn:hover:after { left:150%; }
 
 .btn-outline {
   background:transparent;
@@ -206,13 +185,8 @@ header {
   font-size:12px;
 }
 
-.navlinks a {
-  transition:.2s;
-}
-
-.navlinks a:hover {
-  color:var(--accent);
-}
+.navlinks a { transition:.2s; }
+.navlinks a:hover { color:var(--accent); }
 
 .header-right {
   display:flex;
@@ -403,13 +377,8 @@ header {
   transition:transform .9s cubic-bezier(.2,.7,.2,1);
 }
 
-.country:hover img {
-  transform:scale(1.1);
-}
-
-.country-content {
-  width:100%;
-}
+.country:hover img { transform:scale(1.1); }
+.country-content { width:100%; }
 
 .country-number {
   font-size:11px;
@@ -509,124 +478,86 @@ header {
     #090f12;
 }
 
-/* ИСПРАВЛЕННАЯ ФОТОГАЛЕРЕЯ */
-
 .gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  grid-auto-rows: 240px;
-  gap: 18px;
-  width: 100%;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-auto-rows:240px;
+  gap:18px;
+  width:100%;
 }
 
 .gallery-item {
-  position: relative;
-  min-width: 0;
-  min-height: 0;
-  height: 100%;
-  overflow: hidden;
-  isolation: isolate;
-  background: #182326;
-  border: 1px solid #ffffff19;
-  border-radius: 8px;
+  position:relative;
+  min-width:0;
+  min-height:0;
+  height:100%;
+  overflow:hidden;
+  isolation:isolate;
+  background:#182326;
+  border:1px solid #ffffff19;
+  border-radius:8px;
 }
 
 .gallery-item::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  background: linear-gradient(
-    0deg,
-    rgba(5, 12, 14, .95) 0%,
-    rgba(5, 12, 14, .25) 45%,
-    transparent 100%
-  );
-  pointer-events: none;
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  background:linear-gradient(0deg,rgba(5,12,14,.95) 0%,rgba(5,12,14,.25) 45%,transparent 100%);
+  pointer-events:none;
 }
 
 .gallery-item img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  z-index: -1;
-  transition: transform .8s ease;
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  z-index:-1;
+  transition:transform .8s ease;
 }
 
-.gallery-item:hover img {
-  transform: scale(1.07);
-}
+.gallery-item:hover img { transform:scale(1.07); }
 
 .gallery-large {
-  grid-column: span 2;
-  grid-row: span 2;
+  grid-column:span 2;
+  grid-row:span 2;
 }
 
+.gallery-item:nth-child(2) { grid-column:span 2; }
+.gallery-item:nth-child(3),
+.gallery-item:nth-child(4) { grid-column:span 1; }
+
 .gallery-wide {
-  grid-column: span 2;
-  grid-row: span 1;
+  grid-column:span 4;
+  grid-row:span 1;
 }
 
 .gallery-caption {
-  position: absolute;
-  z-index: 2;
-  left: 22px;
-  right: 20px;
-  bottom: 20px;
-  transition: transform .35s ease;
+  position:absolute;
+  z-index:2;
+  left:22px;
+  right:20px;
+  bottom:20px;
+  transition:transform .35s ease;
 }
 
-.gallery-item:hover .gallery-caption {
-  transform: translateY(-5px);
-}
+.gallery-item:hover .gallery-caption { transform:translateY(-5px); }
 
 .gallery-caption span {
-  display: block;
-  color: #27d6c1;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 2px;
+  display:block;
+  color:#27d6c1;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:2px;
 }
 
 .gallery-caption h3 {
-  color: #fff;
-  font-size: 22px;
-  line-height: 1.2;
-  margin: 8px 0 0;
-}
-
-@media (max-width: 700px) {
-  .gallery-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-auto-rows: 190px;
-    gap: 10px;
-  }
-
-  .gallery-large {
-    grid-column: span 2;
-    grid-row: span 1;
-  }
-
-  .gallery-wide {
-    grid-column: span 2;
-    grid-row: span 1;
-  }
-
-  .gallery-caption {
-    left: 14px;
-    bottom: 14px;
-  }
-
-  .gallery-caption h3 {
-    font-size: 17px;
-  }
-
-  .gallery-caption span {
-    font-size: 9px;
-  }
+  color:#fff;
+  font-size:22px;
+  line-height:1.2;
+  margin:8px 0 0;
 }
 
 /* SHIP ANIMATION */
@@ -714,14 +645,8 @@ header {
   animation:wave 5s ease-in-out infinite alternate;
 }
 
-.wave.one {
-  top:220px;
-}
-
-.wave.two {
-  top:260px;
-  animation-delay:-2s;
-}
+.wave.one { top:220px; }
+.wave.two { top:260px; animation-delay:-2s; }
 
 .ship-caption {
   position:absolute;
@@ -747,13 +672,8 @@ header {
   transition:background .3s;
 }
 
-.process-item:hover {
-  background:#27d6c10a;
-}
-
-.process-item:last-child {
-  border:0;
-}
+.process-item:hover { background:#27d6c10a; }
+.process-item:last-child { border:0; }
 
 .process-item span {
   color:var(--accent);
@@ -859,9 +779,7 @@ header {
   gap:8px;
 }
 
-.field.full {
-  grid-column:1/-1;
-}
+.field.full { grid-column:1/-1; }
 
 .field label {
   font-size:11px;
@@ -893,9 +811,7 @@ header {
   resize:vertical;
 }
 
-.field select option {
-  background:#101719;
-}
+.field select option { background:#101719; }
 
 .form-box .btn {
   width:100%;
@@ -949,33 +865,55 @@ header {
   margin:8px 0;
 }
 
+/* ЦВЕТНЫЕ ИКОНКИ МЕССЕНДЖЕРОВ */
+
 .messengers {
   display:flex;
-  gap:10px;
+  gap:12px;
   flex-wrap:wrap;
 }
 
 .messenger {
-  width:52px;
-  height:52px;
+  --messenger-color:#ffffff;
+  width:56px;
+  height:56px;
   display:flex;
   align-items:center;
   justify-content:center;
-  border:1px solid #ffffff2a;
-  border-radius:7px;
-  transition:.3s;
-}
-
-.messenger:hover {
-  transform:translateY(-6px) scale(1.05);
-  border-color:var(--accent);
-  background:#27d6c114;
+  position:relative;
+  overflow:hidden;
+  border:1px solid color-mix(in srgb,var(--messenger-color) 45%,transparent);
+  border-radius:12px;
+  background:color-mix(in srgb,var(--messenger-color) 9%,#10191b);
+  color:var(--messenger-color);
+  transition:transform .3s ease,background .3s ease,box-shadow .3s ease,border-color .3s ease;
 }
 
 .messenger svg {
-  width:24px;
-  height:24px;
+  width:27px;
+  height:27px;
   fill:currentColor;
+  position:relative;
+  z-index:1;
+  transition:transform .3s ease;
+}
+
+.messenger:hover {
+  transform:translateY(-6px);
+  background:color-mix(in srgb,var(--messenger-color) 18%,#10191b);
+  border-color:var(--messenger-color);
+  box-shadow:0 8px 25px color-mix(in srgb,var(--messenger-color) 30%,transparent);
+}
+
+.messenger:hover svg { transform:scale(1.13); }
+
+.messenger-whatsapp { --messenger-color:#25D366; }
+.messenger-telegram { --messenger-color:#2AABEE; }
+.messenger-vk { --messenger-color:#0077FF; }
+.messenger-max { --messenger-color:#6D8BFF; }
+
+.messenger-max svg {
+  filter:drop-shadow(0 0 5px #8e65ff66);
 }
 
 /* MAP LINK */
@@ -991,9 +929,7 @@ header {
   transition:.2s;
 }
 
-.map-link:hover {
-  gap:17px;
-}
+.map-link:hover { gap:17px; }
 
 /* FOOTER */
 
@@ -1016,9 +952,11 @@ footer {
   flex-wrap:wrap;
 }
 
-.footer-links a:hover {
-  color:var(--accent);
+.footer-links a {
+  transition:color .2s;
 }
+
+.footer-links a:hover { color:var(--accent); }
 
 .footer-brand {
   color:white;
@@ -1039,16 +977,14 @@ footer {
   display:flex;
   align-items:center;
   justify-content:center;
-  background:#27a9e8;
+  background:#2AABEE;
   color:white;
   box-shadow:0 8px 30px #0008;
   transition:.3s;
   animation:floatPulse 3s ease-in-out infinite;
 }
 
-.floating-telegram:hover {
-  transform:scale(1.12);
-}
+.floating-telegram:hover { transform:scale(1.12); }
 
 .floating-telegram svg {
   width:27px;
@@ -1100,33 +1036,19 @@ footer {
 }
 
 @keyframes floatPulse {
-  0%,100% {box-shadow:0 8px 30px #0008,0 0 0 0 #27a9e855}
-  50% {box-shadow:0 8px 30px #0008,0 0 0 10px #27a9e800}
+  0%,100% {box-shadow:0 8px 30px #0008,0 0 0 0 #2AABEE55}
+  50% {box-shadow:0 8px 30px #0008,0 0 0 10px #2AABEE00}
 }
 
 /* RESPONSIVE */
 
 @media(max-width:1000px) {
-  .navlinks {
-    gap:13px;
-  }
+  .navlinks { gap:13px; }
+  .countries { grid-template-columns:repeat(2,1fr); }
+  .form-wrap { grid-template-columns:1fr; gap:30px; }
+  .process-grid { grid-template-columns:1fr 1fr; }
 
-  .countries {
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .form-wrap {
-    grid-template-columns:1fr;
-    gap:30px;
-  }
-
-  .process-grid {
-    grid-template-columns:1fr 1fr;
-  }
-
-  .process-item:nth-child(2) {
-    border-right:0;
-  }
+  .process-item:nth-child(2) { border-right:0; }
 
   .process-item:nth-child(-n+2) {
     border-bottom:1px solid var(--line);
@@ -1134,137 +1056,80 @@ footer {
 }
 
 @media(max-width:700px) {
-  .container {
-    width:calc(100% - 30px);
-  }
-
-  .nav {
-    min-height:70px;
-  }
-
-  .navlinks {
-    display:none;
-  }
-
-  .logo {
-    font-size:12px;
-  }
-
-  .phone {
-    font-size:12px;
-  }
-
-  .phone small {
-    display:none;
-  }
+  .container { width:calc(100% - 30px); }
+  .nav { min-height:70px; }
+  .navlinks { display:none; }
+  .logo { font-size:12px; }
+  .phone { font-size:12px; }
+  .phone small { display:none; }
 
   .hero {
     min-height:680px;
     background-position:60% center;
   }
 
-  .hero-content {
-    padding:80px 0;
-  }
+  .hero-content { padding:80px 0; }
 
   .hero h1 {
     font-size:47px;
     letter-spacing:-2px;
   }
 
-  .hero p {
-    font-size:14px;
-  }
-
-  .hero-stats {
-    gap:24px;
-    margin-top:48px;
-  }
-
-  .hero-stats strong {
-    font-size:19px;
-  }
-
-  .scroll-hint {
-    display:none;
-  }
-
-  .section {
-    padding:75px 0;
-  }
-
-  .countries {
-    grid-template-columns:1fr;
-  }
-
-  .country {
-    min-height:340px;
-  }
-
-  .cards {
-    grid-template-columns:1fr;
-  }
+  .hero p { font-size:14px; }
+  .hero-stats { gap:24px; margin-top:48px; }
+  .hero-stats strong { font-size:19px; }
+  .scroll-hint { display:none; }
+  .section { padding:75px 0; }
+  .countries { grid-template-columns:1fr; }
+  .country { min-height:340px; }
+  .cards { grid-template-columns:1fr; }
 
   .gallery-grid {
-    grid-template-columns:1fr 1fr;
-    grid-template-rows:280px 190px 190px 230px;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-auto-rows:190px;
+    gap:10px;
   }
 
   .gallery-large {
     grid-column:span 2;
-    grid-row:auto;
+    grid-row:span 1;
   }
 
-  .gallery-wide {
-    grid-column:span 2;
-  }
+  .gallery-item:nth-child(2) { grid-column:span 2; }
+  .gallery-item:nth-child(3),
+  .gallery-item:nth-child(4) { grid-column:span 1; }
+  .gallery-wide { grid-column:span 2; }
 
-  .gallery-caption h3 {
-    font-size:18px;
-  }
+  .gallery-caption { left:14px; bottom:14px; }
+  .gallery-caption h3 { font-size:17px; }
+  .gallery-caption span { font-size:9px; }
 
-  .process-grid {
-    grid-template-columns:1fr;
-  }
+  .process-grid { grid-template-columns:1fr; }
 
   .process-item {
     border-right:0;
     border-bottom:1px solid var(--line)!important;
   }
 
-  .process-item:last-child {
-    border-bottom:0!important;
-  }
+  .process-item:last-child { border-bottom:0!important; }
 
-  .cta {
-    padding:35px 24px;
-  }
-
-  .form-box {
-    padding:20px;
-  }
-
-  .form-grid {
-    grid-template-columns:1fr;
-  }
-
-  .field.full {
-    grid-column:auto;
-  }
-
-  .contact-row {
-    align-items:flex-start;
-  }
-
-  .footer-row {
-    flex-direction:column;
-  }
+  .cta { padding:35px 24px; }
+  .form-box { padding:20px; }
+  .form-grid { grid-template-columns:1fr; }
+  .field.full { grid-column:auto; }
+  .contact-row { align-items:flex-start; }
+  .footer-row { flex-direction:column; }
 
   .floating-telegram {
     width:51px;
     height:51px;
     right:15px;
     bottom:15px;
+  }
+
+  .messenger {
+    width:52px;
+    height:52px;
   }
 }
 
@@ -1290,7 +1155,6 @@ footer {
 
 <header>
   <div class="container nav">
-
     <a class="logo" href="#">
       РЕКОМЕНДАЦИЯ<br>АВТО ПЛЮС
       <span>АВТОМОБИЛИ ПОД КЛЮЧ</span>
@@ -1311,17 +1175,13 @@ footer {
         <small>Звонок по России бесплатный</small>
       </a>
     </div>
-
   </div>
 </header>
 
 <main>
 
-<!-- ГЛАВНЫЙ ЭКРАН -->
-
 <section class="hero">
   <div class="container hero-content">
-
     <div class="eyebrow">Япония · Южная Корея · Китай</div>
 
     <h1>
@@ -1352,25 +1212,20 @@ footer {
         <strong>03</strong>
         <span>страны поставки</span>
       </div>
-
       <div>
         <strong>Под ключ</strong>
         <span>от поиска до выдачи</span>
       </div>
-
       <div>
         <strong>24/7</strong>
         <span>приём заявок на сайте</span>
       </div>
     </div>
-
   </div>
 
   <div class="hero-line"></div>
   <div class="scroll-hint">ЛИСТАЙТЕ ВНИЗ ↓</div>
 </section>
-
-<!-- БЕГУЩАЯ СТРОКА -->
 
 <div class="ticker">
   <div class="ticker-track">
@@ -1392,17 +1247,11 @@ footer {
   </div>
 </div>
 
-<!-- НАПРАВЛЕНИЯ -->
-
 <section class="section" id="directions">
   <div class="container">
-
     <div class="section-head reveal">
       <div class="eyebrow">География поставок</div>
-      <h2>
-        Три направления.<br>
-        <span class="accent">Большой выбор.</span>
-      </h2>
+      <h2>Три направления.<br><span class="accent">Большой выбор.</span></h2>
       <p>
         Подбираем автомобили на зарубежных рынках
         с учётом бюджета, состояния, комплектации
@@ -1411,14 +1260,8 @@ footer {
     </div>
 
     <div class="countries">
-
       <a class="country reveal" href="#order">
-        <img
-          src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85"
-          alt="Япония"
-          loading="lazy"
-        >
-
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85" alt="Япония" loading="lazy">
         <div class="country-content">
           <div class="country-number">01 / JAPAN</div>
           <h3>Япония</h3>
@@ -1428,13 +1271,7 @@ footer {
       </a>
 
       <a class="country reveal" href="#order">
-        <img
-          src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=1200&q=85"
-          alt="Южная Корея"
-          loading="lazy"
-          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1538485399081-7c897b1f3a5b?auto=format&fit=crop&w=1200&q=85';"
-        >
-
+        <img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=1200&q=85" alt="Южная Корея" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1538485399081-7c897b1f3a5b?auto=format&fit=crop&w=1200&q=85';">
         <div class="country-content">
           <div class="country-number">02 / SOUTH KOREA</div>
           <h3>Южная Корея</h3>
@@ -1444,12 +1281,7 @@ footer {
       </a>
 
       <a class="country reveal" href="#order">
-        <img
-          src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1000&q=85"
-          alt="Китай"
-          loading="lazy"
-        >
-
+        <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1000&q=85" alt="Китай" loading="lazy">
         <div class="country-content">
           <div class="country-number">03 / CHINA</div>
           <h3>Китай</h3>
@@ -1457,22 +1289,15 @@ footer {
           <div class="country-arrow">↗</div>
         </div>
       </a>
-
     </div>
   </div>
 </section>
 
-<!-- ПРЕИМУЩЕСТВА -->
-
 <section class="section advantages" id="advantages">
   <div class="container">
-
     <div class="section-head reveal">
       <div class="eyebrow">Рекомендация Авто Плюс</div>
-      <h2>
-        Весь процесс —<br>
-        <span class="accent">под контролем</span>
-      </h2>
+      <h2>Весь процесс —<br><span class="accent">под контролем</span></h2>
       <p>
         Не просто поиск автомобиля, а организация сделки
         и доставки с сопровождением на каждом этапе.
@@ -1480,52 +1305,35 @@ footer {
     </div>
 
     <div class="cards">
-
       <div class="card reveal">
         <div class="card-number">01 / ПОДБОР</div>
         <div class="card-icon">⌕</div>
         <h3>Поиск автомобиля</h3>
-        <p>
-          Учитываем пожелания, бюджет, состояние,
-          комплектацию и технические характеристики.
-        </p>
+        <p>Учитываем пожелания, бюджет, состояние, комплектацию и технические характеристики.</p>
       </div>
 
       <div class="card reveal">
         <div class="card-number">02 / ПОКУПКА</div>
         <div class="card-icon">↗</div>
         <h3>Организация сделки</h3>
-        <p>
-          Помогаем пройти этап покупки и подготовить
-          необходимые документы.
-        </p>
+        <p>Помогаем пройти этап покупки и подготовить необходимые документы.</p>
       </div>
 
       <div class="card reveal">
         <div class="card-number">03 / ДОСТАВКА</div>
         <div class="card-icon">⌁</div>
         <h3>Логистика и оформление</h3>
-        <p>
-          Организуем перевозку, таможенные процедуры
-          и дальнейшую выдачу автомобиля.
-        </p>
+        <p>Организуем перевозку, таможенные процедуры и дальнейшую выдачу автомобиля.</p>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- ФОТОГАЛЕРЕЯ -->
-
 <section class="section visual-gallery" id="gallery">
   <div class="container">
-
     <div class="section-head reveal">
       <div class="eyebrow">Мир автомобилей</div>
-      <h2>
-        Находим. Покупаем.<br>
-        <span class="accent">Доставляем.</span>
-      </h2>
+      <h2>Находим. Покупаем.<br><span class="accent">Доставляем.</span></h2>
       <p>
         Автомобили, зарубежные рынки и маршруты доставки.
         Выбирайте автомобиль — организацию оставьте нам.
@@ -1533,13 +1341,8 @@ footer {
     </div>
 
     <div class="gallery-grid">
-
       <div class="gallery-item gallery-large reveal">
-        <img
-          src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=90"
-          alt="Автомобиль"
-          loading="lazy"
-        >
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=90" alt="Автомобиль" loading="lazy">
         <div class="gallery-caption">
           <span>01 / AUTOMOTIVE</span>
           <h3>Автомобиль вашей мечты</h3>
@@ -1547,12 +1350,7 @@ footer {
       </div>
 
       <div class="gallery-item reveal">
-        <img
-          src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=1000&q=85"
-          alt="Южная Корея"
-          loading="lazy"
-          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1538485399081-7c897b1f3a5b?auto=format&fit=crop&w=1000&q=85';"
-        >
+        <img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=1000&q=85" alt="Южная Корея" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1538485399081-7c897b1f3a5b?auto=format&fit=crop&w=1000&q=85';">
         <div class="gallery-caption">
           <span>02 / SOUTH KOREA</span>
           <h3>Южная Корея</h3>
@@ -1560,11 +1358,7 @@ footer {
       </div>
 
       <div class="gallery-item reveal">
-        <img
-          src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1000&q=85"
-          alt="Китай"
-          loading="lazy"
-        >
+        <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1000&q=85" alt="Китай" loading="lazy">
         <div class="gallery-caption">
           <span>03 / CHINA</span>
           <h3>Китай</h3>
@@ -1572,11 +1366,7 @@ footer {
       </div>
 
       <div class="gallery-item reveal">
-        <img
-          src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85"
-          alt="Япония"
-          loading="lazy"
-        >
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85" alt="Япония" loading="lazy">
         <div class="gallery-caption">
           <span>04 / JAPAN</span>
           <h3>Япония</h3>
@@ -1584,195 +1374,102 @@ footer {
       </div>
 
       <div class="gallery-item gallery-wide reveal">
-        <img
-          src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1400&q=85"
-          alt="Ночной город"
-          loading="lazy"
-        >
+        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1400&q=85" alt="Ночной город" loading="lazy">
         <div class="gallery-caption">
           <span>05 / DELIVERY</span>
           <h3>География без границ</h3>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- АНИМАЦИЯ КОРАБЛЯ -->
-
 <section class="section ship-section">
   <div class="container">
-
     <div class="section-head reveal">
       <div class="eyebrow">Путь вашего автомобиля</div>
-      <h2>
-        Из-за границы — <span class="accent">к вам</span>
-      </h2>
-      <p>
-        Организуем доставку автомобиля морским
-        и наземным транспортом.
-      </p>
+      <h2>Из-за границы — <span class="accent">к вам</span></h2>
+      <p>Организуем доставку автомобиля морским и наземным транспортом.</p>
     </div>
 
     <div class="ship-scene reveal">
-
-      <div class="route-label">
-        МОРСКАЯ ДОСТАВКА · ВЛАДИВОСТОК
-      </div>
-
+      <div class="route-label">МОРСКАЯ ДОСТАВКА · ВЛАДИВОСТОК</div>
       <div class="ship">
         <div class="ship-containers"></div>
         <div class="ship-deck"></div>
         <div class="ship-hull"></div>
         <div class="ship-wake"></div>
       </div>
-
       <div class="wave one"></div>
       <div class="wave two"></div>
-
-      <div class="ship-caption">
-        JAPAN · SOUTH KOREA · CHINA → VLADIVOSTOK
-      </div>
-
+      <div class="ship-caption">JAPAN · SOUTH KOREA · CHINA → VLADIVOSTOK</div>
     </div>
   </div>
 </section>
-
-<!-- ЭТАПЫ РАБОТЫ -->
 
 <section class="section" id="process">
   <div class="container">
-
     <div class="section-head reveal">
       <div class="eyebrow">Понятная схема работы</div>
-      <h2>
-        От заявки <span class="accent">до автомобиля</span>
-      </h2>
+      <h2>От заявки <span class="accent">до автомобиля</span></h2>
     </div>
 
     <div class="process-grid reveal">
-
       <div class="process-item">
         <span>01</span>
         <h3>Ваша заявка</h3>
-        <p>
-          Рассказываете, какой автомобиль ищете
-          и на какой бюджет рассчитываете.
-        </p>
+        <p>Рассказываете, какой автомобиль ищете и на какой бюджет рассчитываете.</p>
       </div>
-
       <div class="process-item">
         <span>02</span>
         <h3>Подбор вариантов</h3>
-        <p>
-          Изучаем предложения и согласовываем
-          подходящие автомобили.
-        </p>
+        <p>Изучаем предложения и согласовываем подходящие автомобили.</p>
       </div>
-
       <div class="process-item">
         <span>03</span>
         <h3>Покупка и доставка</h3>
-        <p>
-          Организуем покупку, логистику
-          и необходимые процедуры.
-        </p>
+        <p>Организуем покупку, логистику и необходимые процедуры.</p>
       </div>
-
       <div class="process-item">
         <span>04</span>
         <h3>Получение авто</h3>
-        <p>
-          Сопровождаем процесс до получения
-          автомобиля.
-        </p>
+        <p>Сопровождаем процесс до получения автомобиля.</p>
       </div>
-
     </div>
   </div>
 </section>
-
-<!-- КАЛЬКУЛЯТОР -->
 
 <section class="section">
   <div class="container">
-
     <div class="cta reveal">
-
       <div class="eyebrow">Расчёт стоимости</div>
-
-      <h2>
-        Хотите узнать, во сколько обойдётся автомобиль?
-      </h2>
-
-      <p>
-        Воспользуйтесь нашим Telegram-калькулятором,
-        чтобы предварительно рассчитать стоимость автомобиля.
-      </p>
-
-      <a class="btn"
-         href="https://t.me/Recautoplus_bot"
-         target="_blank" rel="noopener">
-        Открыть калькулятор ↗
-      </a>
-
+      <h2>Хотите узнать, во сколько обойдётся автомобиль?</h2>
+      <p>Воспользуйтесь нашим Telegram-калькулятором, чтобы предварительно рассчитать стоимость автомобиля.</p>
+      <a class="btn" href="https://t.me/Recautoplus_bot" target="_blank" rel="noopener">Открыть калькулятор ↗</a>
     </div>
   </div>
 </section>
 
-<!-- ЗАЯВКА -->
-
 <section class="section" id="order">
   <div class="container form-wrap">
-
     <div class="form-info reveal">
-
       <div class="eyebrow">Начнём с вашей задачи</div>
-
-      <h2>
-        Подберём автомобиль
-        <span class="accent">под ваш запрос</span>
-      </h2>
-
-      <p>
-        Оставьте контакты и расскажите, какой автомобиль
-        ищете. Мы получим вашу заявку и свяжемся с вами.
-      </p>
-
-      <div class="big-phone">
-        <a href="tel:88006000408">8 800 600-04-08</a>
-      </div>
-
+      <h2>Подберём автомобиль <span class="accent">под ваш запрос</span></h2>
+      <p>Оставьте контакты и расскажите, какой автомобиль ищете. Мы получим вашу заявку и свяжемся с вами.</p>
+      <div class="big-phone"><a href="tel:88006000408">8 800 600-04-08</a></div>
       <p>Звонок по России бесплатный.</p>
-
     </div>
 
     <form class="form-box reveal" id="leadForm">
-
       <div class="form-grid">
-
         <div class="field">
           <label for="name">Ваше имя *</label>
-          <input
-            id="name"
-            name="name"
-            placeholder="Как к вам обращаться"
-            required
-            maxlength="80"
-          >
+          <input id="name" name="name" placeholder="Как к вам обращаться" required maxlength="80">
         </div>
 
         <div class="field">
           <label for="phoneInput">Телефон *</label>
-          <input
-            id="phoneInput"
-            name="phone"
-            type="tel"
-            placeholder="+7..."
-            required
-            maxlength="30"
-          >
+          <input id="phoneInput" name="phone" type="tel" placeholder="+7..." required maxlength="30">
         </div>
 
         <div class="field">
@@ -1787,126 +1484,75 @@ footer {
 
         <div class="field">
           <label for="car">Какой автомобиль ищете?</label>
-          <input
-            id="car"
-            name="car"
-            placeholder="Марка и модель"
-            maxlength="120"
-          >
+          <input id="car" name="car" placeholder="Марка и модель" maxlength="120">
         </div>
 
         <div class="field full">
           <label for="comment">Пожелания и бюджет</label>
-          <textarea
-            id="comment"
-            name="comment"
-            placeholder="Год, двигатель, комплектация, бюджет..."
-            maxlength="1000"
-          ></textarea>
+          <textarea id="comment" name="comment" placeholder="Год, двигатель, комплектация, бюджет..." maxlength="1000"></textarea>
         </div>
-
       </div>
 
-      <button class="btn" id="submitBtn" type="submit">
-        Отправить заявку <span>↗</span>
-      </button>
+      <button class="btn" id="submitBtn" type="submit">Отправить заявку <span>↗</span></button>
 
       <div class="hint">
-        После отправки заявки мы получим ваши контактные данные
-        и сможем связаться с вами.
+        После отправки заявки мы получим ваши контактные данные и сможем связаться с вами.
       </div>
 
-      <div
-        class="form-status"
-        id="formStatus"
-        role="status"
-        aria-live="polite"
-      ></div>
-
+      <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
     </form>
   </div>
 </section>
 
-<!-- КОНТАКТЫ -->
-
 <section class="section contact-strip" id="contacts">
   <div class="container contact-row">
-
     <div>
       <div class="eyebrow">Всегда на связи</div>
       <h2>Обсудим ваш автомобиль?</h2>
-
       <p style="color:var(--muted);font-size:13px;margin:0">
         Выберите удобный мессенджер или позвоните нам.
       </p>
 
-      <a
-        class="map-link"
-        href="https://yandex.ru/maps/org/rekomendatsiya_avto_plyus/49445633051?si=mr2e2f999y9pf2nagce4c8yxm4"
-        target="_blank"
-        rel="noopener"
-      >
+      <a class="map-link"
+         href="https://yandex.ru/maps/org/rekomendatsiya_avto_plyus/49445633051?si=mr2e2f999y9pf2nagce4c8yxm4"
+         target="_blank" rel="noopener">
         Владивосток, просп. Красного Знамени, 129, стр. 10 ↗
       </a>
     </div>
 
     <div class="messengers">
 
-      <!-- WHATSAPP -->
-
-      <a
-        class="messenger"
-        href="https://wa.me/79024886682"
-        target="_blank"
-        rel="noopener"
-        aria-label="WhatsApp"
-        title="WhatsApp"
-      >
+      <a class="messenger messenger-whatsapp"
+         href="https://wa.me/79024886682"
+         target="_blank" rel="noopener"
+         aria-label="WhatsApp" title="WhatsApp">
         <svg viewBox="0 0 32 32">
           <path d="M16 3C8.9 3 3.1 8.7 3.1 15.8c0 2.3.6 4.5 1.7 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.1 0 12.9-5.8 12.9-12.9C28.9 8.7 23.1 3 16 3zm0 23.5c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.1 1.1 1.1-4-.3-.4a10.5 10.5 0 1 1 9 4.9zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.2 3.4 5.3 4.8.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.4z"/>
         </svg>
       </a>
 
-      <!-- TELEGRAM -->
-
-      <a
-        class="messenger"
-        href="https://t.me/recautoplus"
-        target="_blank"
-        rel="noopener"
-        aria-label="Telegram"
-        title="Telegram"
-      >
+      <a class="messenger messenger-telegram"
+         href="https://t.me/recautoplus"
+         target="_blank" rel="noopener"
+         aria-label="Telegram" title="Telegram">
         <svg viewBox="0 0 24 24">
           <path d="M21.8 4.2 18.6 20c-.2 1.1-.8 1.4-1.7.9l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.8 8.7-7.9c.4-.4-.1-.6-.6-.2L6.7 14.1 2 12.6c-1-.3-1-1 .2-1.5L20.5 4c.9-.3 1.6.2 1.3 1.2z"/>
         </svg>
       </a>
 
-      <!-- VK -->
-
-      <a
-        class="messenger"
-        href="https://vk.com/rec_auto_plus"
-        target="_blank"
-        rel="noopener"
-        aria-label="ВКонтакте"
-        title="ВКонтакте"
-      >
+      <a class="messenger messenger-vk"
+         href="https://vk.com/rec_auto_plus"
+         target="_blank" rel="noopener"
+         aria-label="ВКонтакте" title="ВКонтакте">
         <svg viewBox="0 0 24 24">
           <path d="M13.1 18.5c-6.7 0-10.5-4.6-10.7-12.2h3.4c.1 5.5 2.5 7.8 4.4 8.3V6.3h3.2v4.8c1.9-.2 3.8-2.3 4.5-4.8h3.2c-.5 3.1-2.7 5.2-4.2 6.1 1.5.7 4 2.5 4.9 6.1h-3.5c-.7-2.4-2.5-4.3-4.9-4.5v4.5h-.3z"/>
         </svg>
       </a>
 
-      <!-- MAX -->
-
-      <a
-        class="messenger"
-        href="https://max.ru/u/f9LHodD0cOJjEXNzorF-EuwDAxsIolpu7hKYw7FTFpz0o_-kHA_10D-yYg4"
-        target="_blank"
-        rel="noopener"
-        aria-label="MAX"
-        title="MAX"
-      >
+      <a class="messenger messenger-max"
+         href="https://max.ru/u/f9LHodD0cOJjEXNzorF-EuwDAxsIolpu7hKYw7FTFpz0o_-kHA_10D-yYg4"
+         target="_blank" rel="noopener"
+         aria-label="MAX" title="MAX">
         <svg viewBox="0 0 24 24">
           <path d="M12 2.5c-5.2 0-9.5 3.8-9.5 8.6 0 2.6 1.3 4.9 3.4 6.5l-.7 3.9 4-2.1c.9.2 1.8.3 2.8.3 5.2 0 9.5-3.8 9.5-8.6S17.2 2.5 12 2.5zm-4.4 9.8c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2 1.2.5 1.2 1.2-.5 1.2-1.2 1.2zm4.4 0c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2 1.2.5 1.2 1.2-1.2 1.2-1.2 1.2zm4.4 0c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2 1.2.5 1.2 1.2-1.2 1.2-1.2 1.2z"/>
         </svg>
@@ -1918,38 +1564,22 @@ footer {
 
 </main>
 
-<!-- ПЛАВАЮЩАЯ КНОПКА TELEGRAM -->
-
-<a
-  class="floating-telegram"
-  href="https://t.me/recautoplus"
-  target="_blank"
-  rel="noopener"
-  aria-label="Написать в Telegram"
-  title="Написать в Telegram"
->
+<a class="floating-telegram"
+   href="https://t.me/recautoplus"
+   target="_blank" rel="noopener"
+   aria-label="Написать в Telegram"
+   title="Написать в Telegram">
   <svg viewBox="0 0 24 24">
     <path d="M21.8 4.2 18.6 20c-.2 1.1-.8 1.4-1.7.9l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.8 8.7-7.9c.4-.4-.1-.6-.6-.2L6.7 14.1 2 12.6c-1-.3-1-1 .2-1.5L20.5 4c.9-.3 1.6.2 1.3 1.2z"/>
   </svg>
 </a>
 
-<!-- FOOTER -->
-
 <footer>
   <div class="container footer-row">
-
     <div>
-      <div class="footer-brand">
-        РЕКОМЕНДАЦИЯ АВТО ПЛЮС
-      </div>
-
-      <div>
-        Владивосток, просп. Красного Знамени, 129, стр. 10
-      </div>
-
-      <a href="tel:88006000408">
-        8 800 600-04-08
-      </a>
+      <div class="footer-brand">РЕКОМЕНДАЦИЯ АВТО ПЛЮС</div>
+      <div>Владивосток, просп. Красного Знамени, 129, стр. 10</div>
+      <a href="tel:88006000408">8 800 600-04-08</a>
     </div>
 
     <div class="footer-links">
@@ -1957,16 +1587,15 @@ footer {
       <a href="https://vk.com/rec_auto_plus" target="_blank" rel="noopener">ВКонтакте</a>
       <a href="https://wa.me/79024886682" target="_blank" rel="noopener">WhatsApp</a>
       <a href="https://max.ru/u/f9LHodD0cOJjEXNzorF-EuwDAxsIolpu7hKYw7FTFpz0o_-kHA_10D-yYg4" target="_blank" rel="noopener">MAX</a>
+    </div>
 
     <div>
       © <span id="year"></span> Рекомендация Авто Плюс
     </div>
-
   </div>
 </footer>
 
 <script>
-
 /* ТЕКУЩИЙ ГОД */
 
 document.getElementById('year').textContent =
@@ -2020,8 +1649,7 @@ leadForm.addEventListener('submit', async function(e) {
 
   if (!payload.name || !payload.phone) {
     formStatus.className = 'form-status error';
-    formStatus.textContent =
-      'Заполните имя и номер телефона.';
+    formStatus.textContent = 'Заполните имя и номер телефона.';
     return;
   }
 
@@ -2031,18 +1659,14 @@ leadForm.addEventListener('submit', async function(e) {
   try {
     const response = await fetch('/api/lead', {
       method:'POST',
-      headers:{
-        'Content-Type':'application/json'
-      },
+      headers:{'Content-Type':'application/json'},
       body:JSON.stringify(payload)
     });
 
     const data = await response.json();
 
     if (!response.ok || !data.ok) {
-      throw new Error(
-        data.error || 'Не удалось отправить заявку'
-      );
+      throw new Error(data.error || 'Не удалось отправить заявку');
     }
 
     formStatus.className = 'form-status success';
@@ -2060,11 +1684,9 @@ leadForm.addEventListener('submit', async function(e) {
 
   } finally {
     submitBtn.disabled = false;
-    submitBtn.innerHTML =
-      'Отправить заявку <span>↗</span>';
+    submitBtn.innerHTML = 'Отправить заявку <span>↗</span>';
   }
 });
-
 </script>
 
 </body>
