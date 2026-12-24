@@ -20,17 +20,13 @@ button,input,textarea,select{font:inherit}
 /* ===== HEADER ===== */
 header{position:absolute;z-index:10;top:0;width:100%;border-bottom:1px solid var(--line)}
 nav{height:92px;display:flex;align-items:center;gap:24px;}
-.logo{display:flex;align-items:center;flex-shrink:0;}
-.logo svg{height:74px;width:auto;display:block;}
+.logo{display:flex;align-items:center;gap:14px;flex-shrink:0;}
+.logo svg{height:70px;width:auto;display:block;}
+.logo-text{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;line-height:1.3;}
 .navlinks{display:flex;gap:26px;font-size:11px;color:#c5cecb;margin-left:auto;}
 .navlinks a:hover{color:var(--accent)}
-.nav-phone{
-  font-size:14px;font-weight:800;color:var(--accent);white-space:nowrap;
-  display:inline-flex;align-items:center;gap:8px;padding:10px 16px;
-  border:1px solid var(--line);transition:.25s;
-}
-.nav-phone:hover{border-color:var(--accent);background:rgba(127,214,232,.08)}
-.nav-phone svg{width:16px;height:16px;fill:currentColor}
+.nav-phone{font-size:15px;font-weight:800;color:var(--accent);white-space:nowrap;letter-spacing:.02em;}
+.nav-phone:hover{color:#fff}
 
 /* ===== HERO ===== */
 .hero{height:100svh;min-height:680px;position:relative;display:flex;align-items:center;overflow:hidden}
@@ -122,11 +118,11 @@ select option{background:#11191d}
 .contact-data small{display:block;color:var(--muted);font-size:9px;letter-spacing:.12em;margin-bottom:7px}
 .contact-data strong,.contact-data a{font-size:15px;font-weight:600}
 
-/* ===== SOCIAL ICONS (BRAND COLORS) ===== */
+/* ===== SOCIAL ICONS ===== */
 .socials{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}
 .social{width:48px;height:48px;border:1px solid var(--line);display:grid;place-items:center;transition:.25s;background:#0d1417}
-.social:hover{transform:translateY(-3px);border-color:currentColor}
-.social svg{width:22px;height:22px;display:block}
+.social:hover{transform:translateY(-3px)}
+.social svg{width:24px;height:24px;display:block}
 .social.tg:hover{border-color:#26A5E4;box-shadow:0 8px 24px rgba(38,165,228,.25)}
 .social.wa:hover{border-color:#25D366;box-shadow:0 8px 24px rgba(37,211,102,.25)}
 .social.max:hover{border-color:#9B5CFF;box-shadow:0 8px 24px rgba(155,92,255,.25)}
@@ -140,7 +136,7 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-s
 
 @media(max-width:900px){
 .navlinks{display:none}
-.nav-phone{margin-left:auto;font-size:13px;padding:8px 12px}
+.nav-phone{margin-left:auto;font-size:13px}
 }
 @media(max-width:800px){
 .catalog{grid-template-columns:repeat(2,1fr)}
@@ -149,9 +145,9 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-s
 @media(max-width:600px){
 .container{width:calc(100% - 36px)}
 nav{height:76px}
-.logo svg{height:62px}
-.nav-phone{font-size:12px;padding:7px 10px}
-.nav-phone span{display:none}
+.logo svg{height:58px}
+.logo-text{font-size:9px}
+.nav-phone{font-size:12px}
 .hero{min-height:720px}
 .hero-bg{background-position:58% center}
 .hero:after{background:linear-gradient(90deg,rgba(5,9,11,.8),rgba(5,9,11,.18)),linear-gradient(0deg,#090d10,transparent 60%)}
@@ -191,7 +187,7 @@ h1{font-size:clamp(48px,13vw,70px)}
 <body>
 <header>
   <nav class="container">
-    <!-- ===== ЛОГОТИП (эмблема) ===== -->
+    <!-- Эмблема + надпись -->
     <a class="logo" href="#top" aria-label="Рекомендация Авто Плюс">
       <svg viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" role="img">
         <defs>
@@ -201,32 +197,27 @@ h1{font-size:clamp(48px,13vw,70px)}
             <stop offset="100%" stop-color="#1f6f80" stop-opacity="0"/>
           </linearGradient>
         </defs>
-        <!-- дуга -->
         <path d="M40 130 A110 110 0 0 1 260 130" fill="none" stroke="url(#ringGrad)" stroke-width="10" stroke-linecap="round"/>
-        <!-- линии транспорта (упрощённые) -->
         <g fill="none" stroke="#9fb4b8" stroke-width="1.2" opacity=".9">
-          <!-- эвакуатор слева -->
           <path d="M55 108 h34 v-10 h-14 l-6-8 h-10 v18"/>
           <path d="M60 108 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0"/>
           <path d="M78 108 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0"/>
           <path d="M72 90 l16 -14 l4 4"/>
-          <!-- авто по центру -->
           <path d="M112 102 q0 -16 22 -16 h32 q22 0 22 16 v6 h-76 z"/>
           <path d="M124 92 h52 l-8 -10 h-36 z"/>
           <path d="M120 108 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0"/>
           <path d="M166 108 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0"/>
-          <!-- экскаватор справа -->
           <path d="M198 108 h34 v-12 h-14 v-8 h-10 v8 h-10 z"/>
           <path d="M214 88 l8 -22 l-6 -8 l10 -4 l4 10"/>
           <path d="M230 64 l8 6 l-4 8"/>
         </g>
-        <!-- текст -->
         <text x="150" y="128" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="22" letter-spacing="1">
           <tspan fill="#7fd6e8">РЕКОМЕНДА</tspan><tspan fill="#ffffff">ЦИЯ</tspan>
         </text>
         <text x="150" y="144" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-weight="600" font-size="9" letter-spacing="4" fill="#c9d4d2">AUTO PLUS</text>
         <text x="150" y="156" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-weight="500" font-size="5.5" letter-spacing="1.5" fill="#9fb0ad">ИМПОРТ АВТОМОБИЛЕЙ И СПЕЦТЕХНИКИ</text>
       </svg>
+      <span class="logo-text">Рекомендация<br>Авто Плюс</span>
     </a>
 
     <div class="navlinks">
@@ -237,11 +228,8 @@ h1{font-size:clamp(48px,13vw,70px)}
       <a href="#contacts">Контакты</a>
     </div>
 
-    <!-- ===== ТЕЛЕФОН СПРАВА ===== -->
-    <a class="nav-phone" href="tel:88006000408" aria-label="Позвонить 8 800 600-04-08">
-      <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1z"/></svg>
-      <span>8 (800) 600-04-08</span>
-    </a>
+    <!-- Телефон полноценной надписью -->
+    <a class="nav-phone" href="tel:88006000408">8 800 600-04-08</a>
   </nav>
 </header>
 
@@ -264,12 +252,10 @@ h1{font-size:clamp(48px,13vw,70px)}
   </div>
 </section>
 
-<!-- ===== SCROLL-DRIVEN VIDEO SECTION ===== -->
 <section class="scroll-video" id="journey">
   <div class="scroll-video-sticky">
     <div class="scroll-video-bg" id="svBg"></div>
     <div class="scroll-video-overlay"></div>
-
     <div class="container scroll-video-content">
       <div class="scroll-video-step active" data-step="0">
         <small>01 / ПОКУПКА</small>
@@ -292,7 +278,6 @@ h1{font-size:clamp(48px,13vw,70px)}
         <p>Завершаем согласованные процедуры и передачу автомобиля.</p>
       </div>
     </div>
-
     <div class="container scroll-video-progress">
       <span id="svCount">01 / 04</span>
       <div class="line"><span id="svProgress"></span></div>
@@ -324,16 +309,13 @@ h1{font-size:clamp(48px,13vw,70px)}
   </div>
 </section>
 
-<!-- ===== MARQUEE SECTION ===== -->
 <section class="marquee-section" id="marquee">
   <div class="marquee-bg" id="marqueeBg"></div>
   <div class="marquee-overlay"></div>
-
   <div class="container marquee-content">
     <div class="kicker">Путь автомобиля</div>
     <h2 class="marquee-title">От покупки<br><em class="accent">до Владивостока.</em></h2>
   </div>
-
   <div class="marquee-track" id="marqueeTrack">
     <span data-img="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=2000&q=90">01 — Покупка</span>
     <span data-img="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=2000&q=90">02 — Подготовка</span>
@@ -348,7 +330,6 @@ h1{font-size:clamp(48px,13vw,70px)}
       <div><div class="kicker">Примеры автомобилей</div><h2>Выбирайте<br><em class="accent">свой вариант.</em></h2></div>
       <a class="btn ghost" href="https://t.me/Recautoplus_bot" target="_blank">Подбор авто ↗</a>
     </div>
-
     <div class="catalog">
       <article class="car reveal">
         <img src="https://car2.autoimg.cn/cardfs/product/g32/M0B/65/78/1400x1050_autohomecar__Chtk2Wdbt0-AB551ABdi40leKpk213.jpg" alt="Jetta VS7" loading="lazy">
@@ -383,4 +364,13 @@ h1{font-size:clamp(48px,13vw,70px)}
   <div class="container">
     <div class="section-head reveal">
       <div><div class="kicker">Отзывы клиентов</div><h2>Нас рекомендуют.</h2></div>
-      <a class="btn ghost" href="https://yandex.ru/maps/org/rekomendatsiya_avto_plyus/49445633051?si=m
+      <a class="btn ghost" href="https://yandex.ru/maps/org/rekomendatsiya_avto_plyus/49445633051?si=mr2e2f999y9pf2nagce4c8yxm4" target="_blank">Все отзывы ↗</a>
+    </div>
+    <div class="reviews">
+      <div class="reveal">
+        <div class="rating">5.0</div><div class="stars">★★★★★</div>
+        <div class="muted">56 оценок · 50 отзывов<br>Яндекс Карты</div>
+      </div>
+      <div class="reveal">
+        <article class="review"><div class="review-head"><strong>Ирина К.</strong><span class="review-date">2 августа</span></div><p>Отметила совпадение аукционной оценки с фактическим состоянием, фотоотчёты и отсутствие скрытых комиссий.</p></article>
+        <article class="review"><div class="review-head"><strong>Оксана Б.</strong><span class="review-date">5 августа 2025</span></div><p>Поблагодарила за подбор автомобиля
