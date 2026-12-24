@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101719">
+<meta name="theme-color" content="#090f12">
 
 <title>Рекомендация Авто Плюс — Автомобили под ключ</title>
-<meta name="description" content="Подбор, покупка и доставка автомобилей из Японии, Южной Кореи и Китая. Рекомендация Авто Плюс — автомобили под ключ.">
+<meta name="description" content="Подбор, покупка и доставка автомобилей из Японии, Южной Кореи и Китая. Рекомендация Авто Плюс.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,19 +14,26 @@
 
 <style>
 :root {
-  --bg:#0b1113;
-  --panel:#141e21;
-  --panel2:#1a282b;
+  --bg:#090f12;
+  --panel:#121d21;
+  --panel2:#1a292d;
   --text:#f4f8f8;
-  --muted:#a5b4b6;
+  --muted:#a4b4b7;
   --accent:#27d6c1;
-  --line:rgba(255,255,255,.11);
+  --line:rgba(255,255,255,.12);
   --max:1200px;
 }
 
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:90px;
+}
+
+body {
   margin:0;
   background:var(--bg);
   color:var(--text);
@@ -34,155 +41,340 @@ body{
   line-height:1.6;
   overflow-x:hidden;
 }
-body:after{
+
+body:after {
   content:"";
   position:fixed;
   inset:0;
   pointer-events:none;
-  opacity:.12;
+  opacity:.08;
   z-index:50;
   background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
 }
-a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit}
-button{cursor:pointer}
-.container{width:min(var(--max),calc(100% - 44px));margin:auto}
-.accent{color:var(--accent)}
-.eyebrow{
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+button,input,select,textarea {
+  font:inherit;
+}
+
+button {
+  cursor:pointer;
+}
+
+img {
+  display:block;
+  max-width:100%;
+}
+
+.container {
+  width:min(var(--max),calc(100% - 44px));
+  margin:auto;
+}
+
+.accent {
+  color:var(--accent);
+}
+
+.section {
+  padding:105px 0;
+}
+
+.eyebrow {
   color:var(--accent);
   font-size:11px;
   font-weight:800;
   letter-spacing:3px;
   text-transform:uppercase;
 }
-.section{padding:105px 0}
-.section-head{max-width:720px;margin-bottom:45px}
-.section-head h2{
+
+.section-head {
+  max-width:720px;
+  margin-bottom:45px;
+}
+
+.section-head h2 {
   font-size:clamp(32px,5vw,55px);
   line-height:1.08;
   letter-spacing:-2px;
   margin:14px 0;
 }
-.section-head p{color:var(--muted);max-width:600px}
-.btn{
-  min-height:52px;
-  padding:14px 23px;
+
+.section-head p {
+  color:var(--muted);
+  max-width:600px;
+  font-size:14px;
+}
+
+.btn {
+  min-height:53px;
+  padding:14px 24px;
   display:inline-flex;
   align-items:center;
   justify-content:center;
-  gap:10px;
+  gap:12px;
   background:var(--accent);
   color:#071514;
   border:1px solid var(--accent);
   border-radius:5px;
   font-weight:800;
   font-size:13px;
+  position:relative;
+  overflow:hidden;
   transition:.3s;
 }
-.btn:hover{
+
+.btn:hover {
   transform:translateY(-4px);
   box-shadow:0 12px 35px #27d6c133;
 }
-.btn-outline{background:transparent;color:white;border-color:#536467}
-.btn-outline:hover{color:var(--accent);border-color:var(--accent)}
-.btn:disabled{opacity:.6;cursor:wait;transform:none}
+
+.btn:after {
+  content:"";
+  position:absolute;
+  top:-50%;
+  left:-100%;
+  width:60%;
+  height:200%;
+  background:#ffffff55;
+  transform:rotate(25deg);
+  transition:left .65s;
+}
+
+.btn:hover:after {
+  left:150%;
+}
+
+.btn-outline {
+  background:transparent;
+  color:white;
+  border-color:#536467;
+}
+
+.btn-outline:hover {
+  color:var(--accent);
+  border-color:var(--accent);
+}
+
+.btn:disabled {
+  opacity:.6;
+  cursor:wait;
+  transform:none;
+}
 
 /* HEADER */
-header{
+
+header {
   position:sticky;
   top:0;
   z-index:40;
-  background:rgba(11,17,19,.88);
+  background:rgba(9,15,18,.9);
   backdrop-filter:blur(18px);
   border-bottom:1px solid var(--line);
 }
-.nav{
-  height:82px;
+
+.nav {
+  min-height:82px;
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:25px;
 }
-.logo{font-size:15px;font-weight:800;letter-spacing:1px;line-height:1.15}
-.logo span{
+
+.logo {
+  font-size:15px;
+  font-weight:800;
+  letter-spacing:1px;
+  line-height:1.15;
+}
+
+.logo span {
   display:block;
   color:var(--accent);
   font-size:9px;
   letter-spacing:3px;
   margin-top:7px;
 }
-.navlinks{display:flex;gap:25px;color:#c5d0d1;font-size:12px}
-.navlinks a{transition:.2s}
-.navlinks a:hover{color:var(--accent)}
-.header-right{display:flex;align-items:center;gap:20px}
-.phone{font-weight:800;white-space:nowrap;font-size:14px}
-.phone small{display:block;color:var(--muted);font-size:10px;font-weight:400;text-align:right}
-.mobile-menu{display:none}
+
+.navlinks {
+  display:flex;
+  gap:23px;
+  color:#c5d0d1;
+  font-size:12px;
+}
+
+.navlinks a {
+  transition:.2s;
+}
+
+.navlinks a:hover {
+  color:var(--accent);
+}
+
+.header-right {
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.phone {
+  font-weight:800;
+  white-space:nowrap;
+  font-size:14px;
+}
+
+.phone small {
+  display:block;
+  color:var(--muted);
+  font-size:10px;
+  font-weight:400;
+  text-align:right;
+}
 
 /* HERO */
-.hero{
-  min-height:730px;
+
+.hero {
+  min-height:760px;
   position:relative;
   display:flex;
   align-items:center;
   overflow:hidden;
   background:
-    linear-gradient(90deg,rgba(5,12,14,.98) 0%,rgba(5,12,14,.83) 43%,rgba(5,12,14,.18) 100%),
-    linear-gradient(0deg,#0b1113 0%,transparent 35%),
+    linear-gradient(90deg,rgba(5,12,14,.98) 0%,rgba(5,12,14,.78) 42%,rgba(5,12,14,.1) 100%),
+    linear-gradient(0deg,#090f12 0%,transparent 35%),
     url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2200&q=90') center/cover;
+  animation:heroAppear 1.4s ease both;
 }
-.hero:before{
+
+.hero:before {
   content:"";
   position:absolute;
-  width:500px;height:500px;
-  right:-100px;top:80px;
+  width:500px;
+  height:500px;
+  right:-100px;
+  top:80px;
   border:1px solid #27d6c122;
   border-radius:50%;
   box-shadow:0 0 0 60px #27d6c10a,0 0 0 120px #27d6c107;
-  animation:orbit 25s linear infinite;
+  animation:orbit 30s linear infinite;
 }
-.hero-content{position:relative;z-index:2;max-width:760px;padding:100px 0}
-.hero h1{
-  font-size:clamp(44px,7vw,82px);
+
+.hero:after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(115deg,transparent 35%,#27d6c10c 50%,transparent 65%);
+  transform:translateX(-100%);
+  animation:lightSweep 8s ease-in-out infinite;
+}
+
+.hero-content {
+  position:relative;
+  z-index:2;
+  max-width:780px;
+  padding:100px 0;
+}
+
+.hero h1 {
+  font-size:clamp(44px,7vw,84px);
   line-height:1.02;
   letter-spacing:-4px;
   margin:23px 0;
 }
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero p{font-size:17px;color:#c2cecf;max-width:560px;margin-bottom:32px}
-.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
-.hero-stats{
+
+.hero h1 em {
+  font-style:normal;
+  color:var(--accent);
+}
+
+.hero p {
+  font-size:17px;
+  color:#c2cecf;
+  max-width:560px;
+  margin-bottom:32px;
+}
+
+.hero-actions {
+  display:flex;
+  gap:13px;
+  flex-wrap:wrap;
+}
+
+.hero-stats {
   display:flex;
   gap:45px;
   flex-wrap:wrap;
   margin-top:65px;
 }
-.hero-stats strong{display:block;font-size:23px;color:white}
-.hero-stats span{font-size:11px;color:var(--muted)}
-.hero-line{
+
+.hero-stats strong {
+  display:block;
+  font-size:23px;
+  color:white;
+}
+
+.hero-stats span {
+  font-size:11px;
+  color:var(--muted);
+}
+
+.hero-line {
   position:absolute;
-  right:0;bottom:80px;
-  width:42%;height:1px;
+  right:0;
+  bottom:80px;
+  width:42%;
+  height:1px;
   background:linear-gradient(90deg,transparent,var(--accent));
   opacity:.5;
 }
-.scroll-hint{
+
+.scroll-hint {
   position:absolute;
-  right:35px;bottom:45px;
+  right:35px;
+  bottom:45px;
   color:#b5c5c6;
   font-size:10px;
   letter-spacing:2px;
   writing-mode:vertical-rl;
 }
 
+/* RUNNING LINE */
+
+.ticker {
+  overflow:hidden;
+  background:var(--accent);
+  color:#061311;
+  padding:14px 0;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+.ticker-track {
+  display:flex;
+  width:max-content;
+  animation:tickerMove 30s linear infinite;
+}
+
+.ticker-track span {
+  padding:0 35px;
+  white-space:nowrap;
+}
+
 /* COUNTRIES */
-.countries{
+
+.countries {
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:18px;
 }
-.country{
-  min-height:390px;
+
+.country {
+  min-height:420px;
   position:relative;
   overflow:hidden;
   border:1px solid var(--line);
@@ -192,159 +384,444 @@ header{
   padding:27px;
   isolation:isolate;
 }
-.country:before{
+
+.country:before {
   content:"";
-  position:absolute;inset:0;
+  position:absolute;
+  inset:0;
   z-index:-1;
-  background:linear-gradient(0deg,rgba(4,10,12,.96),rgba(4,10,12,.05) 85%);
+  background:linear-gradient(0deg,rgba(4,10,12,.97),rgba(4,10,12,.03) 85%);
 }
-.country img{
-  position:absolute;inset:0;
+
+.country img {
+  position:absolute;
+  inset:0;
   z-index:-2;
-  width:100%;height:100%;
+  width:100%;
+  height:100%;
   object-fit:cover;
-  transition:transform .8s cubic-bezier(.2,.7,.2,1);
+  transition:transform .9s cubic-bezier(.2,.7,.2,1);
 }
-.country:hover img{transform:scale(1.09)}
-.country-content{width:100%}
-.country-number{font-size:11px;color:var(--accent);letter-spacing:2px}
-.country h3{font-size:30px;margin:9px 0 3px}
-.country p{font-size:12px;color:#c5d0d1;margin:0 0 20px}
-.country-arrow{
-  width:38px;height:38px;
+
+.country:hover img {
+  transform:scale(1.1);
+}
+
+.country-content {
+  width:100%;
+}
+
+.country-number {
+  font-size:11px;
+  color:var(--accent);
+  letter-spacing:2px;
+}
+
+.country h3 {
+  font-size:32px;
+  margin:9px 0 3px;
+}
+
+.country p {
+  font-size:12px;
+  color:#c5d0d1;
+  margin:0 0 20px;
+}
+
+.country-arrow {
+  width:40px;
+  height:40px;
   border:1px solid #ffffff66;
   border-radius:50%;
-  display:flex;align-items:center;justify-content:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
   transition:.3s;
 }
-.country:hover .country-arrow{background:var(--accent);color:#071514;border-color:var(--accent);transform:rotate(45deg)}
+
+.country:hover .country-arrow {
+  background:var(--accent);
+  color:#071514;
+  border-color:var(--accent);
+  transform:rotate(45deg);
+}
 
 /* ADVANTAGES */
-.advantages{background:#111b1e}
-.cards{
+
+.advantages {
+  background:
+    radial-gradient(ellipse at 80% 20%,#123b3b33,transparent 50%),
+    #111b1e;
+}
+
+.cards {
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:16px;
 }
-.card{
+
+.card {
   padding:30px;
-  min-height:230px;
+  min-height:245px;
   border:1px solid var(--line);
   background:linear-gradient(145deg,#192629,#11191b);
   transition:.35s;
 }
-.card:hover{transform:translateY(-7px);border-color:#27d6c166}
-.card-number{font-size:12px;color:var(--accent);letter-spacing:2px}
-.card-icon{font-size:27px;margin:22px 0 10px}
-.card h3{font-size:19px;margin:0 0 9px}
-.card p{font-size:13px;color:var(--muted);margin:0}
+
+.card:hover {
+  transform:translateY(-9px);
+  border-color:#27d6c177;
+  box-shadow:0 20px 50px #0005;
+}
+
+.card-number {
+  font-size:12px;
+  color:var(--accent);
+  letter-spacing:2px;
+}
+
+.card-icon {
+  font-size:30px;
+  margin:22px 0 10px;
+  transition:transform .4s;
+}
+
+.card:hover .card-icon {
+  transform:scale(1.2) rotate(-8deg);
+}
+
+.card h3 {
+  font-size:19px;
+  margin:0 0 9px;
+}
+
+.card p {
+  font-size:13px;
+  color:var(--muted);
+  margin:0;
+}
+
+/* GALLERY */
+
+.visual-gallery {
+  background:
+    radial-gradient(ellipse at 15% 50%,#123b3b55,transparent 55%),
+    #090f12;
+}
+
+.gallery-grid {
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;
+  grid-template-rows:260px 260px;
+  gap:16px;
+}
+
+.gallery-item {
+  position:relative;
+  overflow:hidden;
+  min-height:240px;
+  background:#182326;
+  border:1px solid #ffffff19;
+  isolation:isolate;
+}
+
+.gallery-item:after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg,#071012 0%,transparent 75%);
+  z-index:-1;
+}
+
+.gallery-item img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+  transition:transform 1s cubic-bezier(.2,.7,.2,1),filter .6s;
+}
+
+.gallery-item:hover img {
+  transform:scale(1.12);
+  filter:brightness(1.15);
+}
+
+.gallery-large {
+  grid-row:span 2;
+}
+
+.gallery-wide {
+  grid-column:span 2;
+}
+
+.gallery-caption {
+  position:absolute;
+  left:23px;
+  right:20px;
+  bottom:20px;
+  transition:transform .4s;
+}
+
+.gallery-item:hover .gallery-caption {
+  transform:translateY(-7px);
+}
+
+.gallery-caption span {
+  color:var(--accent);
+  font-size:10px;
+  letter-spacing:2px;
+  font-weight:800;
+}
+
+.gallery-caption h3 {
+  font-size:23px;
+  margin:7px 0 0;
+}
 
 /* SHIP ANIMATION */
-.ship-section{background:#091114;overflow:hidden}
-.ship-scene{
+
+.ship-section {
+  background:#091114;
+  overflow:hidden;
+}
+
+.ship-scene {
   position:relative;
-  height:340px;
+  height:370px;
   overflow:hidden;
   border:1px solid var(--line);
   background:
     radial-gradient(circle at 75% 25%,#9adbd755 0 4%,transparent 5%),
     linear-gradient(#142b32 0%,#1b4650 54%,#12353d 55%,#0d252c 100%);
 }
-.route-label{
-  position:absolute;left:28px;top:24px;
-  color:#d0eeee;font-size:10px;letter-spacing:3px;
-}
-.ship{
+
+.route-label {
   position:absolute;
-  left:-310px;top:95px;
-  width:290px;height:140px;
+  left:28px;
+  top:24px;
+  color:#d0eeee;
+  font-size:10px;
+  letter-spacing:3px;
+  z-index:2;
+}
+
+.ship {
+  position:absolute;
+  left:-310px;
+  top:95px;
+  width:290px;
+  height:140px;
   animation:sail 19s linear infinite;
 }
-.ship-hull{
-  position:absolute;bottom:0;left:0;
-  width:290px;height:48px;
+
+.ship-hull {
+  position:absolute;
+  bottom:0;
+  left:0;
+  width:290px;
+  height:48px;
   background:#10191b;
   clip-path:polygon(0 0,100% 0,86% 100%,12% 100%);
 }
-.ship-deck{
-  position:absolute;bottom:46px;left:50px;
-  width:190px;height:35px;
+
+.ship-deck {
+  position:absolute;
+  bottom:46px;
+  left:50px;
+  width:190px;
+  height:35px;
   background:#c5d2d0;
   clip-path:polygon(0 100%,10% 0,100% 0,100% 100%);
 }
-.ship-containers{
-  position:absolute;bottom:81px;left:80px;
-  width:42px;height:30px;
+
+.ship-containers {
+  position:absolute;
+  bottom:81px;
+  left:80px;
+  width:42px;
+  height:30px;
   background:#d65d42;
   box-shadow:44px 0 #e1a34b,88px 0 #27a99e,0 -30px #286d75,44px -30px #c95d43;
 }
-.ship-wake{
-  position:absolute;bottom:-13px;left:-85px;
-  width:140px;border-top:3px solid #b5e5e3;border-radius:50%;
+
+.ship-wake {
+  position:absolute;
+  bottom:-13px;
+  left:-85px;
+  width:140px;
+  border-top:3px solid #b5e5e3;
+  border-radius:50%;
 }
-.wave{
-  position:absolute;left:-10%;width:120%;height:80px;
-  border-top:2px solid #54a9aa55;border-radius:50%;
+
+.wave {
+  position:absolute;
+  left:-10%;
+  width:120%;
+  height:80px;
+  border-top:2px solid #54a9aa55;
+  border-radius:50%;
   animation:wave 5s ease-in-out infinite alternate;
 }
-.wave.one{top:220px}
-.wave.two{top:260px;animation-delay:-2s}
+
+.wave.one {
+  top:220px;
+}
+
+.wave.two {
+  top:260px;
+  animation-delay:-2s;
+}
+
+.ship-caption {
+  position:absolute;
+  bottom:24px;
+  left:28px;
+  color:#d0eeee;
+  font-size:11px;
+  letter-spacing:2px;
+}
 
 /* PROCESS */
-.process-grid{
+
+.process-grid {
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  gap:0;
   border-top:1px solid var(--line);
   border-bottom:1px solid var(--line);
 }
-.process-item{padding:30px 24px;border-right:1px solid var(--line)}
-.process-item:last-child{border:0}
-.process-item span{color:var(--accent);font-size:12px;letter-spacing:2px}
-.process-item h3{font-size:17px;margin:15px 0 8px}
-.process-item p{font-size:12px;color:var(--muted);margin:0}
+
+.process-item {
+  padding:30px 24px;
+  border-right:1px solid var(--line);
+  transition:background .3s;
+}
+
+.process-item:hover {
+  background:#27d6c10a;
+}
+
+.process-item:last-child {
+  border:0;
+}
+
+.process-item span {
+  color:var(--accent);
+  font-size:12px;
+  letter-spacing:2px;
+}
+
+.process-item h3 {
+  font-size:17px;
+  margin:15px 0 8px;
+}
+
+.process-item p {
+  font-size:12px;
+  color:var(--muted);
+  margin:0;
+}
 
 /* CTA */
-.cta{
+
+.cta {
   position:relative;
-  padding:70px;
+  padding:75px;
   overflow:hidden;
   background:linear-gradient(110deg,#14272a,#10191b);
   border:1px solid #27d6c133;
 }
-.cta:after{
+
+.cta:after {
   content:"";
   position:absolute;
-  width:360px;height:360px;
+  width:360px;
+  height:360px;
   border:1px solid #27d6c133;
   border-radius:50%;
-  right:-80px;top:-150px;
+  right:-80px;
+  top:-150px;
   box-shadow:0 0 0 45px #27d6c10a,0 0 0 90px #27d6c107;
+  animation:orbit 35s linear infinite;
 }
-.cta h2{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0;max-width:650px}
-.cta p{color:var(--muted);max-width:560px;font-size:14px}
-.cta .btn{margin-top:15px;position:relative;z-index:2}
+
+.cta h2 {
+  font-size:clamp(30px,5vw,48px);
+  line-height:1.1;
+  margin:12px 0;
+  max-width:650px;
+}
+
+.cta p {
+  color:var(--muted);
+  max-width:560px;
+  font-size:14px;
+}
+
+.cta .btn {
+  margin-top:15px;
+  position:relative;
+  z-index:2;
+}
 
 /* FORM */
-.form-wrap{
+
+.form-wrap {
   display:grid;
   grid-template-columns:.8fr 1.2fr;
   gap:60px;
   align-items:start;
 }
-.form-info h2{font-size:clamp(32px,4vw,47px);line-height:1.1;margin:15px 0}
-.form-info p{color:var(--muted);font-size:14px}
-.form-info .big-phone{font-size:22px;font-weight:800;color:white;margin-top:30px}
-.form-box{
+
+.form-info h2 {
+  font-size:clamp(32px,4vw,47px);
+  line-height:1.1;
+  margin:15px 0;
+}
+
+.form-info p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.form-info .big-phone {
+  font-size:22px;
+  font-weight:800;
+  color:white;
+  margin-top:30px;
+}
+
+.form-box {
   background:var(--panel);
   border:1px solid var(--line);
   padding:32px;
 }
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
-.field{display:flex;flex-direction:column;gap:8px}
-.field.full{grid-column:1/-1}
-.field label{font-size:11px;color:#bdc9ca}
-.field input,.field select,.field textarea{
+
+.form-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:17px;
+}
+
+.field {
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.field.full {
+  grid-column:1/-1;
+}
+
+.field label {
+  font-size:11px;
+  color:#bdc9ca;
+}
+
+.field input,
+.field select,
+.field textarea {
   width:100%;
   padding:14px;
   background:#0d1719;
@@ -354,101 +831,408 @@ header{
   outline:none;
   transition:.2s;
 }
-.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent)}
-.field textarea{min-height:110px;resize:vertical}
-.field select option{background:#101719}
-.form-box .btn{width:100%;margin-top:20px}
-.hint{font-size:10px;color:var(--muted);margin-top:12px}
-.form-status{display:none;margin-top:16px;padding:13px;font-size:13px;border-radius:4px}
-.form-status.success{display:block;background:#123d34;color:#b9f5e9}
-.form-status.error{display:block;background:#492426;color:#ffd2d2}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color:var(--accent);
+  box-shadow:0 0 0 3px #27d6c118;
+}
+
+.field textarea {
+  min-height:110px;
+  resize:vertical;
+}
+
+.field select option {
+  background:#101719;
+}
+
+.form-box .btn {
+  width:100%;
+  margin-top:20px;
+}
+
+.hint {
+  font-size:10px;
+  color:var(--muted);
+  margin-top:12px;
+}
+
+.form-status {
+  display:none;
+  margin-top:16px;
+  padding:13px;
+  font-size:13px;
+  border-radius:4px;
+}
+
+.form-status.success {
+  display:block;
+  background:#123d34;
+  color:#b9f5e9;
+}
+
+.form-status.error {
+  display:block;
+  background:#492426;
+  color:#ffd2d2;
+}
 
 /* CONTACTS */
-.contact-strip{background:#142124;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.contact-row{
-  display:flex;align-items:center;justify-content:space-between;
-  gap:30px;flex-wrap:wrap;
+
+.contact-strip {
+  background:#142124;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
 }
-.contact-row h2{font-size:clamp(25px,4vw,37px);margin:8px 0}
-.messengers{display:flex;gap:10px;flex-wrap:wrap}
-.messenger{
-  width:48px;height:48px;
-  display:flex;align-items:center;justify-content:center;
+
+.contact-row {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.contact-row h2 {
+  font-size:clamp(25px,4vw,37px);
+  margin:8px 0;
+}
+
+.messengers {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.messenger {
+  width:52px;
+  height:52px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
   border:1px solid #ffffff2a;
   border-radius:7px;
   transition:.3s;
 }
-.messenger:hover{transform:translateY(-5px);border-color:var(--accent);background:#27d6c114}
-.messenger svg{width:23px;height:23px;fill:currentColor}
+
+.messenger:hover {
+  transform:translateY(-6px) scale(1.05);
+  border-color:var(--accent);
+  background:#27d6c114;
+}
+
+.messenger svg {
+  width:24px;
+  height:24px;
+  fill:currentColor;
+}
+
+/* MAP LINK */
+
+.map-link {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  color:var(--accent);
+  font-size:13px;
+  font-weight:700;
+  margin-top:16px;
+  transition:.2s;
+}
+
+.map-link:hover {
+  gap:17px;
+}
 
 /* FOOTER */
-footer{padding:45px 0;color:var(--muted);font-size:11px}
-.footer-row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
-.footer-links{display:flex;gap:18px;flex-wrap:wrap}
-.footer-links a:hover{color:var(--accent)}
-.footer-brand{color:white;font-weight:800;letter-spacing:1px}
 
-/* ANIMATION */
-.reveal{
+footer {
+  padding:45px 0;
+  color:var(--muted);
+  font-size:11px;
+}
+
+.footer-row {
+  display:flex;
+  justify-content:space-between;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.footer-links {
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+}
+
+.footer-links a:hover {
+  color:var(--accent);
+}
+
+.footer-brand {
+  color:white;
+  font-weight:800;
+  letter-spacing:1px;
+}
+
+/* FLOATING BUTTON */
+
+.floating-telegram {
+  position:fixed;
+  z-index:35;
+  right:22px;
+  bottom:22px;
+  width:57px;
+  height:57px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#27a9e8;
+  color:white;
+  box-shadow:0 8px 30px #0008;
+  transition:.3s;
+  animation:floatPulse 3s ease-in-out infinite;
+}
+
+.floating-telegram:hover {
+  transform:scale(1.12);
+}
+
+.floating-telegram svg {
+  width:27px;
+  height:27px;
+  fill:white;
+}
+
+/* REVEAL ANIMATION */
+
+.reveal {
   opacity:0;
-  transform:translateY(28px);
-  transition:opacity .75s ease,transform .75s ease;
+  transform:translateY(30px);
+  transition:opacity .8s ease,transform .8s ease;
 }
-.reveal.visible{opacity:1;transform:translateY(0)}
-@keyframes sail{
-  from{transform:translateX(0)}
-  to{transform:translateX(calc(100vw + 650px))}
+
+.reveal.visible {
+  opacity:1;
+  transform:translateY(0);
 }
-@keyframes wave{
-  from{transform:translateX(-2%)}
-  to{transform:translateX(2%)}
+
+/* KEYFRAMES */
+
+@keyframes sail {
+  from {transform:translateX(0)}
+  to {transform:translateX(calc(100vw + 650px))}
 }
-@keyframes orbit{to{transform:rotate(360deg)}}
+
+@keyframes wave {
+  from {transform:translateX(-2%)}
+  to {transform:translateX(2%)}
+}
+
+@keyframes orbit {
+  to {transform:rotate(360deg)}
+}
+
+@keyframes heroAppear {
+  from {opacity:.3}
+  to {opacity:1}
+}
+
+@keyframes lightSweep {
+  0%,20% {transform:translateX(-100%)}
+  60%,100% {transform:translateX(100%)}
+}
+
+@keyframes tickerMove {
+  to {transform:translateX(-50%)}
+}
+
+@keyframes floatPulse {
+  0%,100% {box-shadow:0 8px 30px #0008,0 0 0 0 #27a9e855}
+  50% {box-shadow:0 8px 30px #0008,0 0 0 10px #27a9e800}
+}
 
 /* RESPONSIVE */
-@media(max-width:900px){
-  .navlinks{display:none}
-  .countries{grid-template-columns:1fr 1fr}
-  .form-wrap{grid-template-columns:1fr;gap:30px}
-  .process-grid{grid-template-columns:1fr 1fr}
-  .process-item:nth-child(2){border-right:0}
-  .process-item:nth-child(-n+2){border-bottom:1px solid var(--line)}
+
+@media(max-width:1000px) {
+  .navlinks {
+    gap:13px;
+  }
+
+  .countries {
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .form-wrap {
+    grid-template-columns:1fr;
+    gap:30px;
+  }
+
+  .process-grid {
+    grid-template-columns:1fr 1fr;
+  }
+
+  .process-item:nth-child(2) {
+    border-right:0;
+  }
+
+  .process-item:nth-child(-n+2) {
+    border-bottom:1px solid var(--line);
+  }
 }
-@media(max-width:600px){
-  .container{width:calc(100% - 30px)}
-  .nav{height:70px}
-  .logo{font-size:12px}
-  .phone{font-size:12px}
-  .phone small{display:none}
-  .hero{min-height:680px;background-position:60% center}
-  .hero-content{padding:80px 0}
-  .hero h1{font-size:47px;letter-spacing:-2px}
-  .hero p{font-size:14px}
-  .hero-stats{gap:24px;margin-top:48px}
-  .hero-stats strong{font-size:19px}
-  .scroll-hint{display:none}
-  .section{padding:75px 0}
-  .countries{grid-template-columns:1fr}
-  .country{min-height:330px}
-  .cards{grid-template-columns:1fr}
-  .process-grid{grid-template-columns:1fr}
-  .process-item{border-right:0;border-bottom:1px solid var(--line)!important}
-  .process-item:last-child{border-bottom:0!important}
-  .cta{padding:35px 24px}
-  .form-box{padding:20px}
-  .form-grid{grid-template-columns:1fr}
-  .field.full{grid-column:auto}
-  .contact-row{align-items:flex-start}
-  .footer-row{flex-direction:column}
+
+@media(max-width:700px) {
+  .container {
+    width:calc(100% - 30px);
+  }
+
+  .nav {
+    min-height:70px;
+  }
+
+  .navlinks {
+    display:none;
+  }
+
+  .logo {
+    font-size:12px;
+  }
+
+  .phone {
+    font-size:12px;
+  }
+
+  .phone small {
+    display:none;
+  }
+
+  .hero {
+    min-height:680px;
+    background-position:60% center;
+  }
+
+  .hero-content {
+    padding:80px 0;
+  }
+
+  .hero h1 {
+    font-size:47px;
+    letter-spacing:-2px;
+  }
+
+  .hero p {
+    font-size:14px;
+  }
+
+  .hero-stats {
+    gap:24px;
+    margin-top:48px;
+  }
+
+  .hero-stats strong {
+    font-size:19px;
+  }
+
+  .scroll-hint {
+    display:none;
+  }
+
+  .section {
+    padding:75px 0;
+  }
+
+  .countries {
+    grid-template-columns:1fr;
+  }
+
+  .country {
+    min-height:340px;
+  }
+
+  .cards {
+    grid-template-columns:1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:280px 190px 190px 230px;
+  }
+
+  .gallery-large {
+    grid-column:span 2;
+    grid-row:auto;
+  }
+
+  .gallery-wide {
+    grid-column:span 2;
+  }
+
+  .gallery-caption h3 {
+    font-size:18px;
+  }
+
+  .process-grid {
+    grid-template-columns:1fr;
+  }
+
+  .process-item {
+    border-right:0;
+    border-bottom:1px solid var(--line)!important;
+  }
+
+  .process-item:last-child {
+    border-bottom:0!important;
+  }
+
+  .cta {
+    padding:35px 24px;
+  }
+
+  .form-box {
+    padding:20px;
+  }
+
+  .form-grid {
+    grid-template-columns:1fr;
+  }
+
+  .field.full {
+    grid-column:auto;
+  }
+
+  .contact-row {
+    align-items:flex-start;
+  }
+
+  .footer-row {
+    flex-direction:column;
+  }
+
+  .floating-telegram {
+    width:51px;
+    height:51px;
+    right:15px;
+    bottom:15px;
+  }
 }
-@media(prefers-reduced-motion:reduce){
-  *,*:before,*:after{
+
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *:before,
+  *:after {
     animation-duration:.01ms!important;
     animation-iteration-count:1!important;
     scroll-behavior:auto!important;
     transition-duration:.01ms!important;
   }
-  .reveal{opacity:1;transform:none}
+
+  .reveal {
+    opacity:1;
+    transform:none;
+  }
 }
 </style>
 </head>
@@ -457,6 +1241,7 @@ footer{padding:45px 0;color:var(--muted);font-size:11px}
 
 <header>
   <div class="container nav">
+
     <a class="logo" href="#">
       РЕКОМЕНДАЦИЯ<br>АВТО ПЛЮС
       <span>АВТОМОБИЛИ ПОД КЛЮЧ</span>
@@ -465,6 +1250,7 @@ footer{padding:45px 0;color:var(--muted);font-size:11px}
     <nav class="navlinks">
       <a href="#directions">Направления</a>
       <a href="#advantages">Преимущества</a>
+      <a href="#gallery">Галерея</a>
       <a href="#process">Как работаем</a>
       <a href="#order">Заявка</a>
       <a href="#contacts">Контакты</a>
@@ -476,14 +1262,17 @@ footer{padding:45px 0;color:var(--muted);font-size:11px}
         <small>Звонок по России бесплатный</small>
       </a>
     </div>
+
   </div>
 </header>
 
 <main>
 
 <!-- ГЛАВНЫЙ ЭКРАН -->
+
 <section class="hero">
   <div class="container hero-content">
+
     <div class="eyebrow">Япония · Южная Корея · Китай</div>
 
     <h1>
@@ -498,34 +1287,89 @@ footer{padding:45px 0;color:var(--muted);font-size:11px}
     </p>
 
     <div class="hero-actions">
-      <a class="btn" href="#order">Оставить заявку <span>↗</span></a>
-      <a class="btn btn-outline" href="https://t.me/Recautoplus_bot" target="_blank" rel="noopener">
+      <a class="btn" href="#order">
+        Оставить заявку <span>↗</span>
+      </a>
+
+      <a class="btn btn-outline"
+         href="https://t.me/Recautoplus_bot"
+         target="_blank" rel="noopener">
         Рассчитать стоимость
       </a>
     </div>
 
     <div class="hero-stats">
-      <div><strong>03</strong><span>страны поставки</span></div>
-      <div><strong>Под ключ</strong><span>от поиска до выдачи</span></div>
-      <div><strong>24/7</strong><span>приём заявок на сайте</span></div>
+      <div>
+        <strong>03</strong>
+        <span>страны поставки</span>
+      </div>
+
+      <div>
+        <strong>Под ключ</strong>
+        <span>от поиска до выдачи</span>
+      </div>
+
+      <div>
+        <strong>24/7</strong>
+        <span>приём заявок на сайте</span>
+      </div>
     </div>
+
   </div>
+
   <div class="hero-line"></div>
   <div class="scroll-hint">ЛИСТАЙТЕ ВНИЗ ↓</div>
 </section>
 
+<!-- БЕГУЩАЯ СТРОКА -->
+
+<div class="ticker">
+  <div class="ticker-track">
+    <span>АВТОМОБИЛИ ИЗ ЯПОНИИ</span>
+    <span>✦</span>
+    <span>ЮЖНАЯ КОРЕЯ</span>
+    <span>✦</span>
+    <span>АВТОМОБИЛИ ИЗ КИТАЯ</span>
+    <span>✦</span>
+    <span>ДОСТАВКА ПОД КЛЮЧ</span>
+    <span>✦</span>
+    <span>АВТОМОБИЛИ ИЗ ЯПОНИИ</span>
+    <span>✦</span>
+    <span>ЮЖНАЯ КОРЕЯ</span>
+    <span>✦</span>
+    <span>АВТОМОБИЛИ ИЗ КИТАЯ</span>
+    <span>✦</span>
+    <span>ДОСТАВКА ПОД КЛЮЧ</span>
+  </div>
+</div>
+
 <!-- НАПРАВЛЕНИЯ -->
+
 <section class="section" id="directions">
   <div class="container">
+
     <div class="section-head reveal">
       <div class="eyebrow">География поставок</div>
-      <h2>Три направления.<br><span class="accent">Большой выбор.</span></h2>
-      <p>Подбираем автомобили на зарубежных рынках с учётом бюджета, состояния, комплектации и ваших требований.</p>
+      <h2>
+        Три направления.<br>
+        <span class="accent">Большой выбор.</span>
+      </h2>
+      <p>
+        Подбираем автомобили на зарубежных рынках
+        с учётом бюджета, состояния, комплектации
+        и ваших требований.
+      </p>
     </div>
 
     <div class="countries">
+
       <a class="country reveal" href="#order">
-        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85" alt="Япония">
+        <img
+          src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85"
+          alt="Япония"
+          loading="lazy"
+        >
+
         <div class="country-content">
           <div class="country-number">01 / JAPAN</div>
           <h3>Япония</h3>
@@ -535,7 +1379,13 @@ footer{padding:45px 0;color:var(--muted);font-size:11px}
       </a>
 
       <a class="country reveal" href="#order">
-        <img src="https://images.unsplash.com/photo-1538485399081-7c897b1f3a5b?auto=format&fit=crop&w=1000&q=85" alt="Южная Корея">
+        <img
+          src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=1200&q=85"
+          alt="Южная Корея"
+          loading="lazy"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1538485399081-7c897b1f3a5b?auto=format&fit=crop&w=1200&q=85';"
+        >
+
         <div class="country-content">
           <div class="country-number">02 / SOUTH KOREA</div>
           <h3>Южная Корея</h3>
@@ -545,7 +1395,12 @@ footer{padding:45px 0;color:var(--muted);font-size:11px}
       </a>
 
       <a class="country reveal" href="#order">
-        <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1000&q=85" alt="Китай">
+        <img
+          src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1000&q=85"
+          alt="Китай"
+          loading="lazy"
+        >
+
         <div class="country-content">
           <div class="country-number">03 / CHINA</div>
           <h3>Китай</h3>
@@ -553,139 +1408,322 @@ footer{padding:45px 0;color:var(--muted);font-size:11px}
           <div class="country-arrow">↗</div>
         </div>
       </a>
+
     </div>
   </div>
 </section>
 
 <!-- ПРЕИМУЩЕСТВА -->
+
 <section class="section advantages" id="advantages">
   <div class="container">
+
     <div class="section-head reveal">
       <div class="eyebrow">Рекомендация Авто Плюс</div>
-      <h2>Весь процесс —<br><span class="accent">под контролем</span></h2>
-      <p>Не просто поиск автомобиля, а организация сделки и доставки с сопровождением на каждом этапе.</p>
+      <h2>
+        Весь процесс —<br>
+        <span class="accent">под контролем</span>
+      </h2>
+      <p>
+        Не просто поиск автомобиля, а организация сделки
+        и доставки с сопровождением на каждом этапе.
+      </p>
     </div>
 
     <div class="cards">
+
       <div class="card reveal">
         <div class="card-number">01 / ПОДБОР</div>
         <div class="card-icon">⌕</div>
         <h3>Поиск автомобиля</h3>
-        <p>Учитываем пожелания, бюджет, состояние, комплектацию и технические характеристики.</p>
+        <p>
+          Учитываем пожелания, бюджет, состояние,
+          комплектацию и технические характеристики.
+        </p>
       </div>
 
       <div class="card reveal">
         <div class="card-number">02 / ПОКУПКА</div>
         <div class="card-icon">↗</div>
         <h3>Организация сделки</h3>
-        <p>Помогаем пройти этап покупки и подготовить необходимые документы.</p>
+        <p>
+          Помогаем пройти этап покупки и подготовить
+          необходимые документы.
+        </p>
       </div>
 
       <div class="card reveal">
         <div class="card-number">03 / ДОСТАВКА</div>
         <div class="card-icon">⌁</div>
         <h3>Логистика и оформление</h3>
-        <p>Организуем перевозку, таможенные процедуры и дальнейшую выдачу автомобиля.</p>
+        <p>
+          Организуем перевозку, таможенные процедуры
+          и дальнейшую выдачу автомобиля.
+        </p>
       </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ФОТОГАЛЕРЕЯ -->
+
+<section class="section visual-gallery" id="gallery">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <div class="eyebrow">Мир автомобилей</div>
+      <h2>
+        Находим. Покупаем.<br>
+        <span class="accent">Доставляем.</span>
+      </h2>
+      <p>
+        Автомобили, зарубежные рынки и маршруты доставки.
+        Выбирайте автомобиль — организацию оставьте нам.
+      </p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item gallery-large reveal">
+        <img
+          src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=90"
+          alt="Автомобиль"
+          loading="lazy"
+        >
+        <div class="gallery-caption">
+          <span>01 / AUTOMOTIVE</span>
+          <h3>Автомобиль вашей мечты</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img
+          src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=1000&q=85"
+          alt="Южная Корея"
+          loading="lazy"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1538485399081-7c897b1f3a5b?auto=format&fit=crop&w=1000&q=85';"
+        >
+        <div class="gallery-caption">
+          <span>02 / SOUTH KOREA</span>
+          <h3>Южная Корея</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img
+          src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1000&q=85"
+          alt="Китай"
+          loading="lazy"
+        >
+        <div class="gallery-caption">
+          <span>03 / CHINA</span>
+          <h3>Китай</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img
+          src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85"
+          alt="Япония"
+          loading="lazy"
+        >
+        <div class="gallery-caption">
+          <span>04 / JAPAN</span>
+          <h3>Япония</h3>
+        </div>
+      </div>
+
+      <div class="gallery-item gallery-wide reveal">
+        <img
+          src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1400&q=85"
+          alt="Ночной город"
+          loading="lazy"
+        >
+        <div class="gallery-caption">
+          <span>05 / DELIVERY</span>
+          <h3>География без границ</h3>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
 
 <!-- АНИМАЦИЯ КОРАБЛЯ -->
+
 <section class="section ship-section">
   <div class="container">
+
     <div class="section-head reveal">
       <div class="eyebrow">Путь вашего автомобиля</div>
-      <h2>Из-за границы — <span class="accent">к вам</span></h2>
-      <p>Организуем доставку автомобиля морским и наземным транспортом.</p>
+      <h2>
+        Из-за границы — <span class="accent">к вам</span>
+      </h2>
+      <p>
+        Организуем доставку автомобиля морским
+        и наземным транспортом.
+      </p>
     </div>
 
     <div class="ship-scene reveal">
-      <div class="route-label">МОРСКАЯ ДОСТАВКА · ВЛАДИВОСТОК</div>
+
+      <div class="route-label">
+        МОРСКАЯ ДОСТАВКА · ВЛАДИВОСТОК
+      </div>
+
       <div class="ship">
         <div class="ship-containers"></div>
         <div class="ship-deck"></div>
         <div class="ship-hull"></div>
         <div class="ship-wake"></div>
       </div>
+
       <div class="wave one"></div>
       <div class="wave two"></div>
+
+      <div class="ship-caption">
+        JAPAN · SOUTH KOREA · CHINA → VLADIVOSTOK
+      </div>
+
     </div>
   </div>
 </section>
 
-<!-- ЭТАПЫ -->
+<!-- ЭТАПЫ РАБОТЫ -->
+
 <section class="section" id="process">
   <div class="container">
+
     <div class="section-head reveal">
       <div class="eyebrow">Понятная схема работы</div>
-      <h2>От заявки <span class="accent">до автомобиля</span></h2>
+      <h2>
+        От заявки <span class="accent">до автомобиля</span>
+      </h2>
     </div>
 
     <div class="process-grid reveal">
+
       <div class="process-item">
         <span>01</span>
         <h3>Ваша заявка</h3>
-        <p>Рассказываете, какой автомобиль ищете и на какой бюджет рассчитываете.</p>
+        <p>
+          Рассказываете, какой автомобиль ищете
+          и на какой бюджет рассчитываете.
+        </p>
       </div>
+
       <div class="process-item">
         <span>02</span>
         <h3>Подбор вариантов</h3>
-        <p>Изучаем предложения и согласовываем подходящие автомобили.</p>
+        <p>
+          Изучаем предложения и согласовываем
+          подходящие автомобили.
+        </p>
       </div>
+
       <div class="process-item">
         <span>03</span>
         <h3>Покупка и доставка</h3>
-        <p>Организуем покупку, логистику и необходимые процедуры.</p>
+        <p>
+          Организуем покупку, логистику
+          и необходимые процедуры.
+        </p>
       </div>
+
       <div class="process-item">
         <span>04</span>
         <h3>Получение авто</h3>
-        <p>Сопровождаем процесс до получения автомобиля.</p>
+        <p>
+          Сопровождаем процесс до получения
+          автомобиля.
+        </p>
       </div>
+
     </div>
   </div>
 </section>
 
-<!-- ПЕРЕХОД В КАЛЬКУЛЯТОР -->
+<!-- КАЛЬКУЛЯТОР -->
+
 <section class="section">
   <div class="container">
+
     <div class="cta reveal">
+
       <div class="eyebrow">Расчёт стоимости</div>
-      <h2>Хотите узнать, во сколько обойдётся автомобиль?</h2>
-      <p>Воспользуйтесь нашим Telegram-калькулятором, чтобы предварительно рассчитать стоимость автомобиля.</p>
-      <a class="btn" href="https://t.me/Recautoplus_bot" target="_blank" rel="noopener">
+
+      <h2>
+        Хотите узнать, во сколько обойдётся автомобиль?
+      </h2>
+
+      <p>
+        Воспользуйтесь нашим Telegram-калькулятором,
+        чтобы предварительно рассчитать стоимость автомобиля.
+      </p>
+
+      <a class="btn"
+         href="https://t.me/Recautoplus_bot"
+         target="_blank" rel="noopener">
         Открыть калькулятор ↗
       </a>
+
     </div>
   </div>
 </section>
 
-<!-- ФОРМА ЗАЯВКИ -->
+<!-- ЗАЯВКА -->
+
 <section class="section" id="order">
   <div class="container form-wrap">
+
     <div class="form-info reveal">
+
       <div class="eyebrow">Начнём с вашей задачи</div>
-      <h2>Подберём автомобиль <span class="accent">под ваш запрос</span></h2>
-      <p>Оставьте контакты и расскажите, какой автомобиль ищете. Мы получим вашу заявку и свяжемся с вами.</p>
+
+      <h2>
+        Подберём автомобиль
+        <span class="accent">под ваш запрос</span>
+      </h2>
+
+      <p>
+        Оставьте контакты и расскажите, какой автомобиль
+        ищете. Мы получим вашу заявку и свяжемся с вами.
+      </p>
 
       <div class="big-phone">
         <a href="tel:88006000408">8 800 600-04-08</a>
       </div>
+
       <p>Звонок по России бесплатный.</p>
+
     </div>
 
     <form class="form-box reveal" id="leadForm">
+
       <div class="form-grid">
 
         <div class="field">
           <label for="name">Ваше имя *</label>
-          <input id="name" name="name" placeholder="Как к вам обращаться" required maxlength="80">
+          <input
+            id="name"
+            name="name"
+            placeholder="Как к вам обращаться"
+            required
+            maxlength="80"
+          >
         </div>
 
         <div class="field">
           <label for="phoneInput">Телефон *</label>
-          <input id="phoneInput" name="phone" type="tel" placeholder="+7..." required maxlength="30">
+          <input
+            id="phoneInput"
+            name="phone"
+            type="tel"
+            placeholder="+7..."
+            required
+            maxlength="30"
+          >
         </div>
 
         <div class="field">
@@ -700,12 +1738,22 @@ footer{padding:45px 0;color:var(--muted);font-size:11px}
 
         <div class="field">
           <label for="car">Какой автомобиль ищете?</label>
-          <input id="car" name="car" placeholder="Марка и модель" maxlength="120">
+          <input
+            id="car"
+            name="car"
+            placeholder="Марка и модель"
+            maxlength="120"
+          >
         </div>
 
         <div class="field full">
           <label for="comment">Пожелания и бюджет</label>
-          <textarea id="comment" name="comment" placeholder="Год, двигатель, комплектация, бюджет..." maxlength="1000"></textarea>
+          <textarea
+            id="comment"
+            name="comment"
+            placeholder="Год, двигатель, комплектация, бюджет..."
+            maxlength="1000"
+          ></textarea>
         </div>
 
       </div>
@@ -715,52 +1763,103 @@ footer{padding:45px 0;color:var(--muted);font-size:11px}
       </button>
 
       <div class="hint">
-        После отправки заявки мы получим ваши контактные данные и сможем связаться с вами.
+        После отправки заявки мы получим ваши контактные данные
+        и сможем связаться с вами.
       </div>
 
-      <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+      <div
+        class="form-status"
+        id="formStatus"
+        role="status"
+        aria-live="polite"
+      ></div>
+
     </form>
   </div>
 </section>
 
 <!-- КОНТАКТЫ -->
+
 <section class="section contact-strip" id="contacts">
   <div class="container contact-row">
+
     <div>
       <div class="eyebrow">Всегда на связи</div>
       <h2>Обсудим ваш автомобиль?</h2>
+
       <p style="color:var(--muted);font-size:13px;margin:0">
         Выберите удобный мессенджер или позвоните нам.
       </p>
+
+      <a
+        class="map-link"
+        href="https://yandex.ru/maps/org/rekomendatsiya_avto_plyus/49445633051?si=mr2e2f999y9pf2nagce4c8yxm4"
+        target="_blank"
+        rel="noopener"
+      >
+        Владивосток, просп. Красного Знамени, 129, стр. 10 ↗
+      </a>
     </div>
 
     <div class="messengers">
 
-      <!-- WhatsApp -->
-      <a class="messenger" href="https://wa.me/79024886682" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+      <!-- WHATSAPP -->
+
+      <a
+        class="messenger"
+        href="https://wa.me/79024886682"
+        target="_blank"
+        rel="noopener"
+        aria-label="WhatsApp"
+        title="WhatsApp"
+      >
         <svg viewBox="0 0 32 32">
           <path d="M16 3C8.9 3 3.1 8.7 3.1 15.8c0 2.3.6 4.5 1.7 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.1 0 12.9-5.8 12.9-12.9C28.9 8.7 23.1 3 16 3zm0 23.5c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.1 1.1 1.1-4-.3-.4a10.5 10.5 0 1 1 9 4.9zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.2 3.1c.2.2 2.2 3.4 5.3 4.8.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.4z"/>
         </svg>
       </a>
 
-      <!-- Telegram -->
-      <a class="messenger" href="https://t.me/recautoplus" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram">
+      <!-- TELEGRAM -->
+
+      <a
+        class="messenger"
+        href="https://t.me/recautoplus"
+        target="_blank"
+        rel="noopener"
+        aria-label="Telegram"
+        title="Telegram"
+      >
         <svg viewBox="0 0 24 24">
           <path d="M21.8 4.2 18.6 20c-.2 1.1-.8 1.4-1.7.9l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.8 8.7-7.9c.4-.4-.1-.6-.6-.2L6.7 14.1 2 12.6c-1-.3-1-1 .2-1.5L20.5 4c.9-.3 1.6.2 1.3 1.2z"/>
         </svg>
       </a>
 
       <!-- VK -->
-      <a class="messenger" href="https://vk.com/rec_auto_plus" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте">
+
+      <a
+        class="messenger"
+        href="https://vk.com/rec_auto_plus"
+        target="_blank"
+        rel="noopener"
+        aria-label="ВКонтакте"
+        title="ВКонтакте"
+      >
         <svg viewBox="0 0 24 24">
           <path d="M13.1 18.5c-6.7 0-10.5-4.6-10.7-12.2h3.4c.1 5.5 2.5 7.8 4.4 8.3V6.3h3.2v4.8c1.9-.2 3.8-2.3 4.5-4.8h3.2c-.5 3.1-2.7 5.2-4.2 6.1 1.5.7 4 2.5 4.9 6.1h-3.5c-.7-2.4-2.5-4.3-4.9-4.5v4.5h-.3z"/>
         </svg>
       </a>
 
       <!-- MAX -->
-      <a class="messenger" href="https://max.ru/" target="_blank" rel="noopener" aria-label="MAX" title="MAX">
+
+      <a
+        class="messenger"
+        href="https://max.ru/"
+        target="_blank"
+        rel="noopener"
+        aria-label="MAX"
+        title="MAX"
+      >
         <svg viewBox="0 0 24 24">
-          <path d="M12 2.5c-5.2 0-9.5 3.8-9.5 8.6 0 2.6 1.3 4.9 3.4 6.5l-.7 3.9 4-2.1c.9.2 1.8.3 2.8.3 5.2 0 9.5-3.8 9.5-8.6S17.2 2.5 12 2.5zm-4.4 9.8c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2 1.2.5 1.2 1.2-.5 1.2-1.2 1.2zm4.4 0c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2 1.2.5 1.2 1.2-.5 1.2-1.2 1.2zm4.4 0c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2 1.2.5 1.2 1.2-.5 1.2-1.2 1.2z"/>
+          <path d="M12 2.5c-5.2 0-9.5 3.8-9.5 8.6 0 2.6 1.3 4.9 3.4 6.5l-.7 3.9 4-2.1c.9.2 1.8.3 2.8.3 5.2 0 9.5-3.8 9.5-8.6S17.2 2.5 12 2.5zm-4.4 9.8c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2 1.2.5 1.2 1.2-.5 1.2-1.2 1.2zm4.4 0c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2 1.2.5 1.2 1.2-1.2 1.2-1.2 1.2zm4.4 0c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2 1.2.5 1.2 1.2-1.2 1.2-1.2 1.2z"/>
         </svg>
       </a>
 
@@ -770,12 +1869,38 @@ footer{padding:45px 0;color:var(--muted);font-size:11px}
 
 </main>
 
+<!-- ПЛАВАЮЩАЯ КНОПКА TELEGRAM -->
+
+<a
+  class="floating-telegram"
+  href="https://t.me/recautoplus"
+  target="_blank"
+  rel="noopener"
+  aria-label="Написать в Telegram"
+  title="Написать в Telegram"
+>
+  <svg viewBox="0 0 24 24">
+    <path d="M21.8 4.2 18.6 20c-.2 1.1-.8 1.4-1.7.9l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.8 8.7-7.9c.4-.4-.1-.6-.6-.2L6.7 14.1 2 12.6c-1-.3-1-1 .2-1.5L20.5 4c.9-.3 1.6.2 1.3 1.2z"/>
+  </svg>
+</a>
+
+<!-- FOOTER -->
+
 <footer>
   <div class="container footer-row">
+
     <div>
-      <div class="footer-brand">РЕКОМЕНДАЦИЯ АВТО ПЛЮС</div>
-      <div>Владивосток, просп. Красного Знамени, 129, стр. 10</div>
-      <a href="tel:88006000408">8 800 600-04-08</a>
+      <div class="footer-brand">
+        РЕКОМЕНДАЦИЯ АВТО ПЛЮС
+      </div>
+
+      <div>
+        Владивосток, просп. Красного Знамени, 129, стр. 10
+      </div>
+
+      <a href="tel:88006000408">
+        8 800 600-04-08
+      </a>
     </div>
 
     <div class="footer-links">
@@ -785,28 +1910,48 @@ footer{padding:45px 0;color:var(--muted);font-size:11px}
       <a href="https://max.ru/" target="_blank" rel="noopener">MAX</a>
     </div>
 
-    <div>© <span id="year"></span> Рекомендация Авто Плюс</div>
+    <div>
+      © <span id="year"></span> Рекомендация Авто Плюс
+    </div>
+
   </div>
 </footer>
 
 <script>
-document.getElementById('year').textContent = new Date().getFullYear();
 
-/* Плавное появление элементов */
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
+/* ТЕКУЩИЙ ГОД */
+
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+
+/* АНИМАЦИЯ ПОЯВЛЕНИЯ ПРИ ПРОКРУТКЕ */
+
+const revealObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.12 }
+);
 
 document.querySelectorAll('.reveal').forEach(element => {
   revealObserver.observe(element);
 });
 
-/* Отправка заявки в Telegram через Vercel API */
+/* РЕЗЕРВНАЯ ЗАГРУЗКА ИЗОБРАЖЕНИЙ */
+
+document.querySelectorAll('img').forEach(img => {
+  img.addEventListener('error', function() {
+    this.classList.add('image-error');
+  });
+});
+
+/* ОТПРАВКА ЗАЯВКИ В TELEGRAM ЧЕРЕЗ VERCEL */
+
 const leadForm = document.getElementById('leadForm');
 const submitBtn = document.getElementById('submitBtn');
 const formStatus = document.getElementById('formStatus');
@@ -817,15 +1962,18 @@ leadForm.addEventListener('submit', async function(e) {
   formStatus.className = 'form-status';
   formStatus.textContent = '';
 
-  const name = document.getElementById('name').value.trim();
-  const phone = document.getElementById('phoneInput').value.trim();
-  const country = document.getElementById('country').value;
-  const car = document.getElementById('car').value.trim();
-  const comment = document.getElementById('comment').value.trim();
+  const payload = {
+    name: document.getElementById('name').value.trim(),
+    phone: document.getElementById('phoneInput').value.trim(),
+    country: document.getElementById('country').value,
+    car: document.getElementById('car').value.trim(),
+    comment: document.getElementById('comment').value.trim()
+  };
 
-  if (!name || !phone) {
+  if (!payload.name || !payload.phone) {
     formStatus.className = 'form-status error';
-    formStatus.textContent = 'Заполните имя и номер телефона.';
+    formStatus.textContent =
+      'Заполните имя и номер телефона.';
     return;
   }
 
@@ -834,38 +1982,41 @@ leadForm.addEventListener('submit', async function(e) {
 
   try {
     const response = await fetch('/api/lead', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json'
+      method:'POST',
+      headers:{
+        'Content-Type':'application/json'
       },
-      body: JSON.stringify({
-        name,
-        phone,
-        country,
-        car,
-        comment
-      })
+      body:JSON.stringify(payload)
     });
 
     const data = await response.json();
 
     if (!response.ok || !data.ok) {
-      throw new Error(data.error || 'Не удалось отправить заявку');
+      throw new Error(
+        data.error || 'Не удалось отправить заявку'
+      );
     }
 
     formStatus.className = 'form-status success';
-    formStatus.textContent = 'Заявка успешно отправлена! Мы свяжемся с вами.';
+    formStatus.textContent =
+      'Заявка успешно отправлена! Мы свяжемся с вами.';
+
     leadForm.reset();
 
-  } catch (error) {
+  } catch(error) {
     console.error('Lead form error:', error);
+
     formStatus.className = 'form-status error';
-    formStatus.textContent = 'Не удалось отправить заявку. Попробуйте ещё раз или позвоните нам: 8 800 600-04-08.';
+    formStatus.textContent =
+      'Не удалось отправить заявку. Попробуйте ещё раз или позвоните нам: 8 800 600-04-08.';
+
   } finally {
     submitBtn.disabled = false;
-    submitBtn.innerHTML = 'Отправить заявку <span>↗</span>';
+    submitBtn.innerHTML =
+      'Отправить заявку <span>↗</span>';
   }
 });
+
 </script>
 
 </body>
