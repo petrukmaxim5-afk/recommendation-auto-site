@@ -373,4 +373,200 @@ h1{font-size:clamp(48px,13vw,70px)}
       </div>
       <div class="reveal">
         <article class="review"><div class="review-head"><strong>Ирина К.</strong><span class="review-date">2 августа</span></div><p>Отметила совпадение аукционной оценки с фактическим состоянием, фотоотчёты и отсутствие скрытых комиссий.</p></article>
-        <article class="review"><div class="review-head"><strong>Оксана Б.</strong><span class="review-date">5 августа 2025</span></div><p>Поблагодарила за подбор автомобиля
+        <article class="review"><div class="review-head"><strong>Оксана Б.</strong><span class="review-date">5 августа 2025</span></div><p>Поблагодарила за подбор автомобиля в рамках бюджета, постоянную связь и помощь с дополнительными покупками.</p></article>
+        <article class="review"><div class="review-head"><strong>Пухало Михаил</strong><span class="review-date">23 апреля</span></div><p>Отметил быструю доставку Nissan AD Expert и прозрачность взаимодействия.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="container order-grid">
+    <div class="order-copy reveal">
+      <div class="kicker">Заявка</div>
+      <h2>Подберём<br><em class="accent">ваш автомобиль.</em></h2>
+      <p>Оставьте контакты. Обсудим ваши пожелания и возможные варианты.</p>
+      <a class="btn ghost" href="https://t.me/Recautoplus_bot" target="_blank">Открыть калькулятор ↗</a>
+    </div>
+    <form id="leadForm" class="reveal">
+      <div class="field"><label for="name">ИМЯ</label><input id="name" name="name" placeholder="Ваше имя" required></div>
+      <div class="field"><label for="phone">ТЕЛЕФОН</label><input id="phone" name="phone" type="tel" placeholder="+7..." required></div>
+      <div class="field"><label for="country">НАПРАВЛЕНИЕ</label><select id="country" name="country"><option value="">Не выбрано</option><option>Япония</option><option>Южная Корея</option><option>Китай</option></select></div>
+      <div class="field"><label for="car">АВТОМОБИЛЬ</label><input id="car" name="car" placeholder="Марка и модель"></div>
+      <div class="field"><label for="comment">КОММЕНТАРИЙ</label><textarea id="comment" name="comment" placeholder="Бюджет и пожелания"></textarea></div>
+      <button class="btn" id="submitBtn" type="submit">Отправить заявку ↗</button>
+      <div id="formStatus" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<section class="container contacts" id="contacts">
+  <div class="reveal">
+    <div class="kicker">Контакты</div>
+    <h2>Всегда<br><em class="accent">на связи.</em></h2>
+    <div class="contact-data">
+      <div><small>ТЕЛЕФОН КОМПАНИИ</small><a href="tel:88006000408">8 800 600-04-08</a></div>
+      <div><small>АДРЕС</small><strong>Владивосток, просп. Красного Знамени, 129, стр. 10</strong></div>
+    </div>
+
+    <div class="socials">
+      <!-- Telegram (оригинальный логотип, цвет #26A5E4) -->
+      <a class="social tg" href="https://t.me/recautoplus" target="_blank" aria-label="Telegram">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="12" fill="#26A5E4"/><path fill="#fff" d="M18.9 6.6 16.2 19c-.2.9-.7 1.1-1.4.7l-3.9-2.9-1.9 1.8c-.2.2-.4.4-.8.4l.3-4 7.3-6.6c.3-.3-.1-.5-.5-.2L7.2 13.9l-3.9-1.2c-.8-.3-.9-.8.2-1.2L18 5.7c.7-.3 1.3.2 1 .9z"/></svg>
+      </a>
+      <!-- WhatsApp (оригинальный логотип, цвет #25D366) -->
+      <a class="social wa" href="https://wa.me/79024886682" target="_blank" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="12" fill="#25D366"/><path fill="#fff" d="M12.04 4.5a7.5 7.5 0 0 0-6.47 11.3L4.5 19.5l3.83-1a7.5 7.5 0 1 0 3.71-14zm0 13.6a6.1 6.1 0 0 1-3.1-.85l-.23-.14-2.3.6.61-2.24-.15-.23a6.1 6.1 0 1 1 5.17 2.86zm3.35-4.56c-.18-.1-1.1-.54-1.27-.6-.17-.06-.3-.1-.42.1-.13.18-.49.6-.6.73-.11.13-.22.14-.4.05-.18-.1-.8-.3-1.52-.94-.56-.5-.94-1.12-1.05-1.3-.11-.19-.01-.29.08-.39.08-.08.18-.22.28-.34.1-.11.13-.19.19-.31.06-.13.03-.24-.02-.34-.05-.1-.42-1.03-.58-1.4-.15-.38-.31-.33-.42-.33h-.36c-.13 0-.34.05-.51.24-.18.19-.67.65-.67 1.6s.69 1.85.78 1.98c.1.13 1.35 2.05 3.26 2.88.46.2.82.32 1.1.4.46.15.88.13 1.21.08.37-.05 1.1-.45 1.27-.89.16-.44.16-.81.11-.89-.05-.08-.18-.13-.36-.22z"/></svg>
+      </a>
+      <!-- MAX (оригинальный логотип, цвет #9B5CFF) -->
+      <a class="social max" href="https://max.ru/u/f9LHodD0cOJjEXNzorF-EuwDAxsIolpu7hKYw7FTFpz0o_-kHA_10D-yYg4" target="_blank" aria-label="MAX">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="12" fill="#9B5CFF"/><path fill="#fff" d="M12 5.5C8.4 5.5 5.5 7.9 5.5 11c0 1.7.9 3.3 2.3 4.4L7 19l3-1.4c.6.2 1.3.3 2 .3 3.6 0 6.5-2.4 6.5-5.5S15.6 5.5 12 5.5zm-2.6 7.4c-.4 0-.7-.3-.7-.7V9.8c0-.4.3-.7.7-.7s.7.3.7.7v2.4c0 .4-.3.7-.7.7zm2.6 0c-.4 0-.7-.3-.7-.7V9.8c0-.4.3-.7.7-.7s.7.3.7.7v2.4c0 .4-.3.7-.7.7zm2.6 0c-.4 0-.7-.3-.7-.7V9.8c0-.4.3-.7.7-.7s.7.3.7.7v2.4c0 .4-.3.7-.7.7z"/></svg>
+      </a>
+      <!-- ВКонтакте (оригинальный логотип, цвет #0077FF) -->
+      <a class="social vk" href="https://vk.com/rec_auto_plus" target="_blank" aria-label="ВКонтакте">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="12" fill="#0077FF"/><path fill="#fff" d="M12.8 16.3c-4.6 0-7.2-3.1-7.3-8.3h2.3c.1 3.8 1.8 5.4 3.1 5.7V8h2.2v3.3c1.3-.1 2.7-1.6 3.2-3.3h2.2c-.4 2-1.9 3.5-2.9 4.1 1 .5 2.8 1.8 3.4 4.2h-2.4c-.5-1.6-1.8-2.8-3.4-3v3h-.4z"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span>© Рекомендация Авто Плюс</span>
+    <span>Автомобили из Японии, Южной Кореи и Китая</span>
+  </div>
+</footer>
+
+<script>
+/* ===== REVEAL ===== */
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+/* ===== SCROLL-DRIVEN VIDEO ===== */
+(function(){
+  const section = document.getElementById('journey');
+  if(!section) return;
+  const bg = document.getElementById('svBg');
+  const steps = [...section.querySelectorAll('.scroll-video-step')];
+  const countEl = document.getElementById('svCount');
+  const progressEl = document.getElementById('svProgress');
+
+  const images = [
+    'https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=2000&q=90',
+    'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=2000&q=90',
+    'https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=2000&q=90',
+    'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=90'
+  ];
+  images.forEach(src=>{ const i=new Image(); i.src=src; });
+
+  const layers = images.map((src,i)=>{
+    const layer = document.createElement('div');
+    layer.style.cssText = `position:absolute;inset:0;background:url('${src}') center/cover no-repeat;opacity:${i===0?1:0};transition:opacity .25s linear;will-change:opacity;`;
+    bg.appendChild(layer);
+    return layer;
+  });
+
+  let currentStep = -1;
+  function update(){
+    const rect = section.getBoundingClientRect();
+    const total = rect.height - window.innerHeight;
+    let progress = -rect.top / total;
+    progress = Math.max(0, Math.min(1, progress));
+    progressEl.style.width = (progress*100) + '%';
+    const stepIndex = Math.min(steps.length-1, Math.floor(progress * steps.length));
+    if(stepIndex !== currentStep){
+      currentStep = stepIndex;
+      steps.forEach((s,i)=>s.classList.toggle('active', i===stepIndex));
+      countEl.textContent = `0${stepIndex+1} / 0${steps.length}`;
+    }
+    const exact = progress * (steps.length - 1);
+    layers.forEach((layer,i)=>{
+      const dist = Math.abs(exact - i);
+      const op = Math.max(0, 1 - dist / 0.8);
+      layer.style.opacity = op.toFixed(3);
+    });
+    bg.style.transform = `scale(${1.05 + progress*0.05})`;
+    requestAnimationFrame(update);
+  }
+  update();
+})();
+
+/* ===== MARQUEE ===== */
+(function(){
+  const track = document.getElementById('marqueeTrack');
+  const bg = document.getElementById('marqueeBg');
+  if(!track || !bg) return;
+  track.innerHTML += track.innerHTML;
+  const items = [...track.querySelectorAll('span')];
+  bg.style.backgroundImage = `url(${items[0].dataset.img})`;
+  items[0].classList.add('active');
+  let currentImg = items[0].dataset.img;
+  let lastActive = items[0];
+  function update(){
+    const center = window.innerWidth / 2;
+    let closest = null, minDist = Infinity;
+    items.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      const elCenter = rect.left + rect.width / 2;
+      const dist = Math.abs(elCenter - center);
+      if(dist < minDist){ minDist = dist; closest = el; }
+    });
+    if(closest && closest !== lastActive){
+      lastActive.classList.remove('active');
+      closest.classList.add('active');
+      lastActive = closest;
+      const img = closest.dataset.img;
+      if(img && img !== currentImg){
+        currentImg = img;
+        bg.style.backgroundImage = `url(${img})`;
+      }
+    }
+    requestAnimationFrame(update);
+  }
+  update();
+})();
+
+/* ===== FORM ===== */
+const leadForm=document.getElementById('leadForm');
+const submitBtn=document.getElementById('submitBtn');
+const formStatus=document.getElementById('formStatus');
+leadForm.addEventListener('submit',async function(e){
+  e.preventDefault();
+  const formData=new FormData(leadForm);
+  const data={
+    name:formData.get('name'),
+    phone:formData.get('phone'),
+    country:formData.get('country'),
+    car:formData.get('car'),
+    comment:formData.get('comment')
+  };
+  submitBtn.disabled=true;
+  submitBtn.textContent='Отправляем...';
+  formStatus.textContent='';
+  try{
+    const response=await fetch('/api/lead',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(data)
+    });
+    if(!response.ok) throw new Error('Ошибка отправки');
+    formStatus.textContent='Заявка отправлена. Мы свяжемся с вами.';
+    leadForm.reset();
+  }catch(error){
+    formStatus.textContent='Не удалось отправить. Напишите нам в мессенджер или позвоните.';
+  }finally{
+    submitBtn.disabled=false;
+    submitBtn.textContent='Отправить заявку ↗';
+  }
+});
+</script>
+</body>
+</html>
